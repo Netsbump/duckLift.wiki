@@ -28,7 +28,7 @@ L'application vise également à enrichir ma maîtrise de certaines technologies
 <!-- VUE D'ENSEMBLE DU PROJET -->
 <p id="vue-d-ensemble"></p>
 
-## 1. [Vue d'Ensemble du Projet]
+## 1. Vue d'Ensemble du Projet
 
     Objectifs : 
     Public Cible : Interaction avec les utilisateurs finaux pour comprendre leurs besoins.
@@ -43,23 +43,29 @@ L'application vise également à enrichir ma maîtrise de certaines technologies
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
-2. [Planification et Roadmap]
+## 2. Planification et Roadmap
 
     Cahier des Charges
     Roadmap et Milestones
 
-3. [Conception Technique]
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+## 3. Conception Technique
 
     Architecture du Système : Définition de l'architecture système (client-serveur, microservices).
     Modélisation des Données : Conception préliminaire de la base de données et des modèles de données.
     Conception des Classes : Définition des classes d'entités et application des principes SOLID pour une POO robuste.
 
-4. [Interface Utilisateur et UX]
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+## 4. Interface Utilisateur et UX
 
     Wireframes et Maquettes : Développement de wireframes, de maquette et/ou de prototypes pour les interfaces utilisateur.
     Principes de Design UI/UX : Inspiration, attentes, accessibilité, Lien Figma
 
-5. [Développement]
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+## 5. Développement
 
     Environnement de Développement : VsCode, Visual Studio 2022
     Guidelines de Codage : 
@@ -93,7 +99,9 @@ L'application vise également à enrichir ma maîtrise de certaines technologies
   - Techniques et outils utilisés pour le profiling et l'optimisation des performances.
   - Approches pour assurer des temps de réponse rapides et une utilisation efficace des ressources.
 
-6. [Tests et Assurance Qualité]
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+## 6. Tests et Assurance Qualité
 
     Stratégie de Test
     Outils de Test
@@ -101,7 +109,9 @@ L'application vise également à enrichir ma maîtrise de certaines technologies
   - Tests d'Intégration : Vérification de l'interaction entre différents modules et services.
   - Tests E2E : Utilisation Playwright pour simuler des scénarios utilisateur complets
 
-7. [Déploiement et Maintenance]
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+## 7. Déploiement et Maintenance
 
 ### Processus de Déploiement : 
   - CI/CD : Mise en place d'un pipeline d'intégration continue et de déploiement continu avec GitHub Actions (ou Jenkins).
@@ -123,7 +133,9 @@ L'application vise également à enrichir ma maîtrise de certaines technologies
   - [ ] Planification des sauvegardes de données.
   - [ ] Procédures de restauration en cas de défaillance.
 
-8. [Documentation et Ressources]
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+## 8. Documentation et Ressources
 
 ### Documentation Technique : Cette section concerne la documentation technique et la formation des utilisateurs.
 
@@ -133,7 +145,9 @@ L'application vise également à enrichir ma maîtrise de certaines technologies
     
 ### Ressources Externes
 
-9. [FAQ et Support]
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+## 9. FAQ et Support
 
     Questions Fréquentes
     Contacts pour le Support
@@ -143,7 +157,11 @@ L'application vise également à enrichir ma maîtrise de certaines technologies
   Guides d'utilisation pour les utilisateurs finaux.
   Screenshot, carrousel tour tuto
 
-10. [Journal de Bord]
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+## 10. Journal de Bord
 
     Mises à Jour du Projet
     Réflexions et Apprentissages
+
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
