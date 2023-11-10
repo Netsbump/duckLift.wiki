@@ -8,26 +8,7 @@ Introduction : DuckLift est une application mobile conçue pour simplifier et am
 
 L'application vise également à enrichir ma maîtrise de certaines technologies en consolidant mes compétences existantes et en en explorant de nouvelles.
 
-<!-- TABLE DES MATIÈRES -->
-<details>
-  <summary>Table des Matières</summary>
-  <ol>
-    <li><a href="#vue-d-ensemble">Vue d'Ensemble du Projet</a></li>
-    <li><a href="#planification-et-roadmap">Planification et Roadmap</a></li>
-    <li><a href="#conception-technique">Conception Technique</a></li>
-    <li><a href="#ui-ux">Interface Utilisateur et UX</a></li>
-    <li><a href="#developpement">Développement</a></li>
-    <li><a href="#tests">Tests et Assurance Qualité</a></li>
-    <li><a href="#deploiement">Déploiement et Maintenance</a></li>
-    <li><a href="#documentation">Documentation et Ressources</a></li>
-    <li><a href="#faq">FAQ et Support</a></li>
-    <li><a href="#journal">Journal de Bord</a></li>
-  </ol>
-</details>
-
 <!-- VUE D'ENSEMBLE DU PROJET -->
-<p id="vue-d-ensemble"></p>
-
 ## 1. Vue d'Ensemble du Projet
 
     Objectifs : 
