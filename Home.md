@@ -8,7 +8,6 @@ Introduction : DuckLift est une application mobile conçue pour simplifier et am
 
 L'application vise également à enrichir ma maîtrise de certaines technologies en consolidant mes compétences existantes et en en explorant de nouvelles.
 
-<!-- VUE D'ENSEMBLE DU PROJET -->
 ## 1. Vue d'Ensemble du Projet
 
     Objectifs : 
@@ -48,9 +47,9 @@ L'application vise également à enrichir ma maîtrise de certaines technologies
 
 ## 5. Développement
 
-    Environnement de Développement : VsCode, Visual Studio 2022
-    Guidelines de Codage : 
-    Intégration des Technologies : 
+Environnement de Développement : VsCode, Visual Studio 2022
+Guidelines de Codage : 
+Intégration des Technologies : 
 - Front-End : React Native, TypeScript, Expo, Chakra UI, TanStack Query.
 - Back-End : .NET, Entity Framework Core, LINQ, Duende Identity Server.
 - Base de Données : PostgreSQL.
