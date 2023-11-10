@@ -28,7 +28,7 @@ L'application vise également à enrichir ma maîtrise de certaines technologies
 <!-- VUE D'ENSEMBLE DU PROJET -->
 <p id="vue-d-ensemble"></p>
 
-1. [Vue d'Ensemble du Projet]
+## 1. [Vue d'Ensemble du Projet]
 
     Objectifs : 
     Public Cible : Interaction avec les utilisateurs finaux pour comprendre leurs besoins.
