@@ -43,6 +43,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - [ ] Schéma de conception de l'architecture de l'application : inclut la navigation, les données, et l'interaction avec d'autres services ou API.
 - [ ] Modélisation des données
 - [ ] Conception des Classes
+- [ ] Définition des critères de sécurité et de confidentialité (données de santé)
 - [ ] Wireframes
 - [ ] Maquettes Détaillées 
 - [ ] Prototypage
@@ -87,7 +88,7 @@ A venir : inclure des images de wireframes ou de maquettes. Ajoutez un lien vers
 Environnement de Développement : VsCode, Visual Studio 2022
 
 ### Guidelines 
-Fournir des détails sur les standards de codage et les meilleures pratiques adoptées.
+Fournir des détails sur les standards de codage et les meilleures pratiques adoptées. (guides de style de code, des conventions de nommage)
 
 ### Intégration des Technologies 
 - Front-End : React Native, TypeScript, Expo, Chakra UI, TanStack Query, pandaCSS, React Paper (ou MUI), Storybooks, Zustand (state) et Immer, Library Mouse Events, Touch Event : https://use-gesture.netlify.app/ 
