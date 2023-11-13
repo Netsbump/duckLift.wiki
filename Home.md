@@ -41,7 +41,6 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## 2. Planification et Roadmap
 
-## Roadmap et Milestones
 - [ ] Création de user stories 
 - [ ] Schéma de conception de l'architecture de l'application : inclut la navigation, les données, et l'interaction avec d'autres services ou API.
 - [ ] Modélisation des données
@@ -55,10 +54,6 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - [ ] Tests
 - [ ] Déploiement
 - [ ] Livraison
-
-Conception des interfaces utilisateur (UI Design) : Développez le design visuel de l'application, y compris les couleurs, les polices, et les éléments graphiques.
-
-Prototypage : Créez un prototype fonctionnel de l'application pour tester et améliorer la conception. Cela peut être fait à l'aide d'outils de prototypage.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
