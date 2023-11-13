@@ -4,79 +4,88 @@ Bienvenue sur le Wiki de DuckLift
 
 Comment Utiliser ce Wiki : Instructions sur la navigation dans le wiki et la recherche d'informations spécifiques.
 
-Introduction : DuckLift est une application mobile conçue pour simplifier et améliorer la visualisation et le suivi des programmes d'haltérophilie pour les membres de mon club. Cette application permet aux athlètes de consulter facilement leurs programmes, leurs progressions et de recevoir des annonces du coach directement sur leur téléphone.
+DuckLift est une application mobile conçue pour simplifier et améliorer la visualisation et le suivi des programmes d'haltérophilie pour les membres de mon club. Cette application permet aux athlètes de consulter facilement leurs programmes, leurs progressions et de recevoir des annonces du coach directement sur leur téléphone.
 
 L'application vise également à enrichir ma maîtrise de certaines technologies en consolidant mes compétences existantes et en en explorant de nouvelles.
 
 ## 1. Vue d'Ensemble du Projet
 
 ### Objectif du Projet
-Décrivez clairement ce que votre application doit faire.
+Le projet est la réalisation d'un projet complet incluants : la conception logiciel, le design ui/ux, le front-end, le backend, la persistance des données en incluant les divers tests et respectant la sécurité des informations des utilisateurs.
 
 ### Contraintes Techniques
-Déterminez les plateformes (iOS, Android), les technologies et les outils que vous utiliserez.
+L'application doit être distribué sur les plateformes iOS et Android. On aura donc essentiellement un rendu mobile, mais il faudra aussi garder en tête qu'un affiche sur tablette est possible.
 
 ### Public Cible 
-Interaction avec les utilisateurs finaux pour comprendre leurs besoins.
+Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le Coach de ce club.
 
 ### Fonctionnalités Clés : 
-    
-- Visualisation de la programmation d’haltéro publié 3 fois par semaine sur messenger par le coach
-- Gestion des Athlètes : Profils détaillés, suivi des performances, planification des entraînements.
-- Journal d'Entraînement : Enregistrement des exercices, des poids, et des répétitions.
-- Tableau de Bord du Coach : Vue d'ensemble des performances et des progrès des athlètes.
-- Notifications et Annonces : Système de notifications pour les mises à jour importantes.
-- Calculateur de Charges : Outil pour calculer les charges optimales basées sur les pourcentages des maxima.
-- Suivi de la Progression : Graphiques et visualisations pour suivre les progrès au fil du temps.
-- Page de saisie et de visualisation des max pour calcul auto par rapport à la prog donnée
+
+## V1
+- Authentification
+- Visualisation de la programmation d'entrainement du jour publié 3 fois par semaine par le coach.
+- Page Profil des Athlètes : Profils détaillés (poids, taille, age, catégorie).
+- Journal d'Entraînement et planification (Coach): Enregistrement des exercices, des poids, et des répétitions en fonction.
 - Page messages annonce importance coach (feed)
-- Page profil
-- Système de notifications (nouveau message, nouvelle prog)
-- Calcul auto pour les montées en charge (ex 80 → 95%)
+- Tableau de Bord du Coach : Bibliothèque d'entrainements enregistré, accès aux fiches des Athlètes.
+- Notifications et Annonces : Système de notifications pour les mises à jour importantes, messages, nouvelles programmation.
+- Programmation qui s'adapte à la fiche de l'athlète (pour les poids), par exemple calcul auto pour les montées en charge (ex 80 → 95%).
+- Calculateur de Charges : Outil pour calculer les charges optimales basées sur les pourcentages des maxima.
+- Page de saisie et de visualisation des max pour calcul auto par rapport à la prog donnée
+
+## V2
+- Suivi de la Progression : Graphiques et visualisations pour suivre les progrès au fil du temps.
+- Mode hors ligne
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
 ## 2. Planification et Roadmap
 
-### Cahier des Charges 
-
-## Contenu Détaillé 
-Fournissez des sous-sections pour le cahier des charges et la roadmap avec des détails spécifiques, comme des timelines ou des objectifs par étape.
-
 ## Roadmap et Milestones
-- **Découpage en Tâches**: Divisez le projet en tâches plus petites et gérables.
-- **Création de Tickets**: Utilisez des outils comme Jira ou Trello pour créer des tickets pour chaque tâche.
-- **Priorisation**: Déterminez l'ordre dans lequel les tâches doivent être réalisées.
-- Création de user stories et élaboration d'un backlog produit.
+- [ ] Création de user stories 
+- [ ] Schéma de conception de l'architecture de l'application : inclut la navigation, les données, et l'interaction avec d'autres services ou API.
+- [ ] Modélisation des données
+- [ ] Conception des Classes
+- [ ] Wireframes
+- [ ] Maquettes Détaillées 
+- [ ] Prototypage
+- [ ] Elaboration d'un backlog produit et utilisation de GitHub Projects.
+- [ ] Installation de l'environnement de dev (docker, CI/CD)
+- [ ] Dev Front et Back
+- [ ] Tests
+- [ ] Déploiement
+- [ ] Livraison
+
+Conception des interfaces utilisateur (UI Design) : Développez le design visuel de l'application, y compris les couleurs, les polices, et les éléments graphiques.
+
+Prototypage : Créez un prototype fonctionnel de l'application pour tester et améliorer la conception. Cela peut être fait à l'aide d'outils de prototypage.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
 ## 3. Conception Technique
 
 ## Architecture du Système 
-Définition de l'architecture système (client-serveur, microservices).
+
+A venir : Schéma de l'architecture du système 
 
 ## Modélisation des Données 
-Conception préliminaire de la base de données et des modèles de données.
 
-## Conception des Classes : Définition des classes d'entités et application des principes SOLID pour une POO robuste.
+A venir : Schéma de conception préliminaire de la base de données et des modèles de données.
+
+## Conception des Classes
+
+Définition des classes d'entités et application des principes SOLID pour une POO robuste.
 Schémas et Liens : Ajout des schémas d'architecture et des modèles de données, si disponibles. liens vers des ressources externes ou des documents complémentaires.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
 ## 4. Interface Utilisateur et UX
 
-## Wireframes et Maquettes 
-Développement de wireframes, de maquette et/ou de prototypes pour les interfaces utilisateur.
+## Wireframes 
+## Maquettes
+## Prototypage
 
-## Principes de Design UI/UX 
-Inspiration, attentes, accessibilité, Lien Figma
-- **Wireframes**: Créez des esquisses simples pour chaque écran de votre application.
-- **Maquettes Détaillées**: Utilisez des outils comme Figma ou Adobe XD pour des maquettes plus élaborées.
-- **Parcours Utilisateur**: Imaginez le chemin que l'utilisateur prendra dans l'application.
-Exemples Visuels : Inclure des images de wireframes ou de maquettes. Ajoutez un lien vers Figma ou d'autres outils utilisés pour la conception.
-- UI UX  ⇒  app gowod
-- Penser à la visualisation tablette
+A venir : inclure des images de wireframes ou de maquettes. Ajoutez un lien vers Figma ou d'autres outils utilisés pour la conception.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
@@ -84,8 +93,8 @@ Exemples Visuels : Inclure des images de wireframes ou de maquettes. Ajoutez un 
 
 Environnement de Développement : VsCode, Visual Studio 2022
 
-### Guidelines de Codage 
-Fournissez des détails sur les standards de codage et les meilleures pratiques adoptées.
+### Guidelines 
+Fournir des détails sur les standards de codage et les meilleures pratiques adoptées.
 
 ### Intégration des Technologies 
 - Front-End : React Native, TypeScript, Expo, Chakra UI, TanStack Query, pandaCSS, React Paper (ou MUI), Storybooks, Zustand (state) et Immer, Library Mouse Events, Touch Event : https://use-gesture.netlify.app/ 
