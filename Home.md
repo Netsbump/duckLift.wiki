@@ -2,8 +2,6 @@
 
 Bienvenue sur le Wiki de DuckLift
 
-Comment Utiliser ce Wiki : Instructions sur la navigation dans le wiki et la recherche d'informations spécifiques.
-
 DuckLift est une application mobile conçue pour simplifier et améliorer la visualisation et le suivi des programmes d'haltérophilie pour les membres de mon club. Cette application permet aux athlètes de consulter facilement leurs programmes, leurs progressions et de recevoir des annonces du coach directement sur leur téléphone.
 
 L'application vise également à enrichir ma maîtrise de certaines technologies en consolidant mes compétences existantes et en en explorant de nouvelles.
