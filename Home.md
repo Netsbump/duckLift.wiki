@@ -102,6 +102,7 @@ Page de Saisie et Visualisation des Max
 
 ## Architecture du Système 
 
+```markdown
 +-------------------+       +-------------------+       +-------------------+
 |                   |       |                   |       |                   |
 |    Frontend       |       |     Backend       |       |  Base de Données  |
@@ -114,7 +115,7 @@ Page de Saisie et Visualisation des Max
          | HTTP/HTTPS               | TCP/IP                    |
          | RESTful API              | SQL Queries               |
          |------------------------->|-------------------------->|
-
+```
 
 ## Modélisation des Données 
 
