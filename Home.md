@@ -58,7 +58,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## 3. Conception Technique
 
-\## User Stories 
+## User Stories 
 
 Authentification
 
