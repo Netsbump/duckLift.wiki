@@ -41,8 +41,8 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 - [X] Création de user stories 
 - [ ] Schéma de conception de l'architecture de l'application : inclut la navigation, les données, et l'interaction avec d'autres services ou API.
-- [ ] Modélisation des données
-- [X] Conception des Classes
+- [X] Modélisation des données
+- [ ] Conception des Classes
 - [ ] Définition des critères de sécurité et de confidentialité (données de santé)
 - [ ] Wireframes
 - [ ] Maquettes Détaillées 
