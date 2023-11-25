@@ -43,7 +43,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - [X] Schéma de conception de l'architecture de l'application simplifié
 - [X] Modélisation des données
 - [ ] Wireframes
-- [ ] Maquettes Détaillées 
+- [ ] Maquettes 
 - [ ] Prototypage
 - [ ] Elaboration d'un backlog produit et utilisation de GitHub Projects.
 - [ ] Installation de l'environnement de dev (docker, CI/CD)
