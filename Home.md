@@ -39,7 +39,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## 2. Planification et Roadmap
 
-- [ ] Création de user stories 
+- [X] Création de user stories 
 - [ ] Schéma de conception de l'architecture de l'application : inclut la navigation, les données, et l'interaction avec d'autres services ou API.
 - [ ] Modélisation des données
 - [ ] Conception des Classes
@@ -58,7 +58,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## 3. Conception Technique
 
-## User Stories 
+\## User Stories 
 
 Authentification
 
