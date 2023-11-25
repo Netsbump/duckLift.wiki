@@ -40,7 +40,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 ## 2. Planification et Roadmap
 
 - [X] Création de user stories 
-- [ ] Schéma de conception de l'architecture de l'application : inclut la navigation, les données, et l'interaction avec d'autres services ou API.
+- [X] Schéma de conception de l'architecture de l'application simplifié
 - [X] Modélisation des données
 - [ ] Conception des Classes
 - [ ] Définition des critères de sécurité et de confidentialité (données de santé)
@@ -61,8 +61,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 ## User Stories 
 
 Authentification
-
-    En tant qu'athlète, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder à mes informations d'entraînement et à mes progrès personnels.
+<p>En tant qu'athlète, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder à mes informations d'entraînement et à mes progrès personnels.</p>
 
 Visualisation de la Programmation d'Entraînement
 
