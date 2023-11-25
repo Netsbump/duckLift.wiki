@@ -102,7 +102,19 @@ Page de Saisie et Visualisation des Max
 
 ## Architecture du Système 
 
-A venir : Schéma de l'architecture du système 
++-------------------+       +-------------------+       +-------------------+
+|                   |       |                   |       |                   |
+|    Frontend       |       |     Backend       |       |  Base de Données  |
+|                   |       |                   |       |                   |
+|  - React Native   |       |  - .NET Core API  |       |  - PostgreSQL     |
+|  - Expo           |       |                   |       |                   |
+|                   |       |                   |       |                   |
++-------------------+       +-------------------+       +-------------------+
+         |                          |                           |
+         | HTTP/HTTPS               | TCP/IP                    |
+         | RESTful API              | SQL Queries               |
+         |------------------------->|-------------------------->|
+
 
 ## Modélisation des Données 
 
