@@ -42,7 +42,6 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - [X] Création de user stories 
 - [X] Schéma de conception de l'architecture de l'application simplifié
 - [X] Modélisation des données
-- [ ] Définition des critères de sécurité et de confidentialité (données de santé)
 - [ ] Wireframes
 - [ ] Maquettes Détaillées 
 - [ ] Prototypage
