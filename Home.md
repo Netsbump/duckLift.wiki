@@ -42,7 +42,6 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - [X] Création de user stories 
 - [X] Schéma de conception de l'architecture de l'application simplifié
 - [X] Modélisation des données
-- [ ] Conception des Classes
 - [ ] Définition des critères de sécurité et de confidentialité (données de santé)
 - [ ] Wireframes
 - [ ] Maquettes Détaillées 
@@ -60,42 +59,43 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## User Stories 
 
-<ins>Authentification</ins>
+### <ins>Authentification</ins>
+
 En tant qu'athlète, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder à mes informations d'entraînement et à mes progrès personnels.
 
-<ins>Visualisation de la Programmation d'Entraînement</ins>
+### <ins>Visualisation de la Programmation d'Entraînement</ins>
 
 En tant qu'athlète, je veux voir la programmation d'entraînement du jour publiée par le coach, afin que je sache quel entraînement effectuer à chaque session.
 
-<ins>Page Profil des Athlètes</ins>
+### <ins>Page Profil des Athlètes</ins>
 
 En tant qu'athlète, je veux pouvoir visualiser et mettre à jour mon profil (poids, taille, âge, catégorie), afin de suivre mes progrès et m'assurer que la programmation est adaptée à mes besoins.
 
-<ins>Journal d'Entraînement et Planification pour le Coach</ins>
+### <ins>Journal d'Entraînement et Planification pour le Coach</ins>
 
 En tant que coach, je veux pouvoir enregistrer et planifier les exercices, poids et répétitions pour mes athlètes, afin de gérer efficacement leur progression.
 
-<ins>Page de Messages et Annonces du Coach</ins>
+### <ins>Page de Messages et Annonces du Coach</ins>
 
 En tant qu'athlète, je veux recevoir des annonces et messages importants du coach, afin de rester informé des mises à jour et des conseils.
 
-<ins>Tableau de Bord du Coach</ins>
+### <ins>Tableau de Bord du Coach</ins>
 
 En tant que coach, je veux avoir un tableau de bord pour accéder aux bibliothèques d'entraînements et aux fiches des athlètes, afin de gérer plus efficacement l'entraînement de mon équipe.
 
-<ins>Notifications et Annonces</ins>
+### <ins>Notifications et Annonces</ins>
 
 En tant qu'athlète, je veux recevoir des notifications pour les mises à jour importantes, les messages et les nouvelles programmations, afin de ne rien manquer d'important.
 
-<ins>Programmation Personnalisée</ins>
+### <ins>Programmation Personnalisée</ins>
 
 En tant qu'athlète, je veux que la programmation s'adapte automatiquement à ma fiche (pour les poids), pour que je puisse optimiser mon entraînement en fonction de mes capacités actuelles.
 
-<ins>Calculateur de Charges</ins>
+### <ins>Calculateur de Charges</ins>
 
 En tant qu'athlète, je veux un outil pour calculer les charges optimales basées sur les pourcentages de mes maxima, afin de maximiser mon entraînement en toute sécurité.
 
-<ins>Page de Saisie et Visualisation des Max</ins>
+### <ins>Page de Saisie et Visualisation des Max</ins>
 
 En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le calculateur de charge puisse ajuster automatiquement les poids en fonction de ma programmation.
 
@@ -181,11 +181,6 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le
 - Un `User` peut avoir **plusieurs** `PerformanceRecords` pour différents `Exercises`.
 - Un `Coach` peut créer **plusieurs** `Announcements`.
 - Un `User` peut recevoir **plusieurs** `Notifications`.
-
-## Conception des Classes
-
-Définition des classes d'entités et application des principes SOLID pour une POO robuste.
-Schémas et Liens : Ajout des schémas d'architecture et des modèles de données, si disponibles. liens vers des ressources externes ou des documents complémentaires.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
