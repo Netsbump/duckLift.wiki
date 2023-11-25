@@ -108,8 +108,6 @@ A venir : Schéma de l'architecture du système
 
 ### Conception préliminaire de la base de données et des modèles de données
 
-## Tables
-
 ### `Users`
 - `user_id`: INT, PRIMARY KEY, AUTO_INCREMENT
 - `email`: VARCHAR
