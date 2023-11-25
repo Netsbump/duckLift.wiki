@@ -56,6 +56,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## 3. Conception Technique
 
+
 ## User Stories 
 
 ### <ins>Authentification</ins>
@@ -98,6 +99,7 @@ En tant qu'athlète, je veux un outil pour calculer les charges optimales basée
 
 En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le calculateur de charge puisse ajuster automatiquement les poids en fonction de ma programmation.
 
+
 ## Architecture du Système 
 
 ```markdown
@@ -114,6 +116,7 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le
          | RESTful API              | SQL Queries               |
          |------------------------->|-------------------------->|
 ```
+
 
 ## Modélisation des Données 
 
