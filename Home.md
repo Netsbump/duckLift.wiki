@@ -99,6 +99,8 @@ En tant qu'athlète, je veux un outil pour calculer les charges optimales basée
 
 En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le calculateur de charge puisse ajuster automatiquement les poids en fonction de ma programmation.
 
+***
+
 
 ## Architecture du Système 
 
@@ -192,7 +194,7 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le
 ## Maquettes
 ## Prototypage
 
-A venir : inclure des images de wireframes ou de maquettes. Ajoutez un lien vers Figma ou d'autres outils utilisés pour la conception.
+A venir : inclure des images de wireframes ou de maquettes. Ajout d'un lien vers Figma.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
