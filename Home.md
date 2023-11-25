@@ -60,42 +60,42 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## User Stories 
 
-Authentification
+_Authentification_
 <p>En tant qu'athlète, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder à mes informations d'entraînement et à mes progrès personnels.</p>
 
-Visualisation de la Programmation d'Entraînement
+_Visualisation de la Programmation d'Entraînement_
 
     En tant qu'athlète, je veux voir la programmation d'entraînement du jour publiée par le coach, afin que je sache quel entraînement effectuer à chaque session.
 
-Page Profil des Athlètes
+_Page Profil des Athlètes_
 
     En tant qu'athlète, je veux pouvoir visualiser et mettre à jour mon profil (poids, taille, âge, catégorie), afin de suivre mes progrès et m'assurer que la programmation est adaptée à mes besoins.
 
-Journal d'Entraînement et Planification pour le Coach
+_Journal d'Entraînement et Planification pour le Coach_
 
     En tant que coach, je veux pouvoir enregistrer et planifier les exercices, poids et répétitions pour mes athlètes, afin de gérer efficacement leur progression.
 
-Page de Messages et Annonces du Coach
+_Page de Messages et Annonces du Coach_
 
     En tant qu'athlète, je veux recevoir des annonces et messages importants du coach, afin de rester informé des mises à jour et des conseils.
 
-Tableau de Bord du Coach
+_Tableau de Bord du Coach_
 
     En tant que coach, je veux avoir un tableau de bord pour accéder aux bibliothèques d'entraînements et aux fiches des athlètes, afin de gérer plus efficacement l'entraînement de mon équipe.
 
-Notifications et Annonces
+_Notifications et Annonces_
 
     En tant qu'athlète, je veux recevoir des notifications pour les mises à jour importantes, les messages et les nouvelles programmations, afin de ne rien manquer d'important.
 
-Programmation Personnalisée
+_Programmation Personnalisée_
 
     En tant qu'athlète, je veux que la programmation s'adapte automatiquement à ma fiche (pour les poids), pour que je puisse optimiser mon entraînement en fonction de mes capacités actuelles.
 
-Calculateur de Charges
+_Calculateur de Charges_
 
     En tant qu'athlète, je veux un outil pour calculer les charges optimales basées sur les pourcentages de mes maxima, afin de maximiser mon entraînement en toute sécurité.
 
-Page de Saisie et Visualisation des Max
+_Page de Saisie et Visualisation des Max_
 
     En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le calculateur de charge puisse ajuster automatiquement les poids en fonction de ma programmation.
 
