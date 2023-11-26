@@ -236,6 +236,8 @@ A venir : inclure des images de wireframes ou de maquettes. Ajout d'un lien vers
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
+***
+
 # 5. Développement
 
 Environnement de Développement : VsCode, Visual Studio 2022
@@ -274,6 +276,8 @@ Fournir des détails sur les standards de codage et les meilleures pratiques ado
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
+***
+
 # 6. Tests et Assurance Qualité
 
 ## Stratégie de Test
@@ -285,6 +289,8 @@ Fournir des détails sur les standards de codage et les meilleures pratiques ado
 - Tests E2E : Utilisation Playwright pour simuler des scénarios utilisateur complets
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+***
 
 # 7. Déploiement et Maintenance
 
@@ -315,6 +321,8 @@ Checklist : Transformez les éléments de monitoring et de backups en une checkl
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
+***
+
 # 8. Documentation et Ressources
 
 ## Documentation Technique : Cette section concerne la documentation technique et la formation des utilisateurs.
@@ -327,6 +335,8 @@ Checklist : Transformez les éléments de monitoring et de backups en une checkl
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
+***
+
 # 9. FAQ et Support
 
     Questions Fréquentes
@@ -338,6 +348,8 @@ Checklist : Transformez les éléments de monitoring et de backups en une checkl
   Screenshot, carrousel tour tuto
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+***
 
 # 10. Journal de Bord
 
