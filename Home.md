@@ -19,11 +19,11 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## Fonctionnalités Principales : 
 
-### Page Principale
+### <ins>Page Principale</ins>
 - **Visualisation de la Programmation d'Entraînement (Journal d’entraînements)**
   - Détails des exercices, pourcentages de travail et répétitions.
 
-### Tableau de Bord des Athlètes
+### <ins>Tableau de Bord des Athlètes</ins>
 - **Page Profil des Athlètes**
   - Profils détaillés avec nom, prénom, poids, taille, âge, et catégorie.
 - **Page de Saisie et Visualisation des Max**
@@ -32,7 +32,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - **Page Calculateur de Charges**
   - Outil pour calculer les charges basées sur les pourcentages des maxima.
 
-### Tableau de Bord du Coach
+### <ins>Tableau de Bord du Coach</ins>
 - **Accès aux Fiches des Athlètes**
   - Filtres par poids, maxima, catégories, sexe.
 - **Bibliothèque d'Entraînements Enregistrés**
@@ -40,7 +40,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - **Création et Publication d’Entraînements**
   - Interface pour élaborer et partager les programmes d'entraînement.
 
-### Page Réglages
+### <ins>Page Réglages</ins>
 - **Deconnexion**
 - **FAQ**
 - **Aide**
@@ -49,11 +49,13 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
   - Suppression du compte.
 - **Changement de Mot de Passe**
 
-### Notifications et Annonces
+### <ins>Notifications et Annonces</ins>
 - **Page Messages et Annonces Importants du Coach**
   - Fonctionnalité de suivi des lectures "vu par".
 - **Annonces de Nouvelles Programmations d'Entraînement**
   - Alertes pour les nouveaux programmes disponibles.
+
+***
 
 ## Fonctionnalités à Venir
 
@@ -69,6 +71,8 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
   - Personnalisation linguistique de l'application.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+***
 
 # 2. Planification et Roadmap
 
@@ -87,8 +91,9 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
-# 3. Conception Technique
+***
 
+# 3. Conception Technique
 
 ## User Stories 
 
@@ -134,7 +139,6 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le
 
 ***
 
-
 ## Architecture du Système 
 
 ```markdown
@@ -152,6 +156,7 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le
          |------------------------->|-------------------------->|
 ```
 
+***
 
 ## Modélisation des Données 
 
@@ -220,6 +225,8 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le
 - Un `User` peut recevoir **plusieurs** `Notifications`.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+***
 
 # 4. Interface Utilisateur et UX
 
