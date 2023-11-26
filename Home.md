@@ -17,23 +17,56 @@ L'application doit être distribué sur les plateformes iOS et Android. On aura 
 ### Public Cible 
 Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le Coach de ce club.
 
-### Fonctionnalités Clés : 
+### Fonctionnalités Principales : 
 
-## V1
-- Authentification
-- Visualisation de la programmation d'entrainement du jour publié 3 fois par semaine par le coach.
-- Page Profil des Athlètes : Profils détaillés (poids, taille, age, catégorie).
-- Journal d'Entraînement et planification (Coach): Enregistrement des exercices, des poids, et des répétitions en fonction.
-- Page messages annonce importance coach (feed)
-- Tableau de Bord du Coach : Bibliothèque d'entrainements enregistré, accès aux fiches des Athlètes.
-- Notifications et Annonces : Système de notifications pour les mises à jour importantes, messages, nouvelles programmation.
-- Programmation qui s'adapte à la fiche de l'athlète (pour les poids), par exemple calcul auto pour les montées en charge (ex 80 → 95%).
-- Calculateur de Charges : Outil pour calculer les charges optimales basées sur les pourcentages des maxima.
-- Page de saisie et de visualisation des max pour calcul auto par rapport à la prog donnée
+## Page Principale
+- **Visualisation de la Programmation d'Entraînement (Journal d’entraînements)**
+  - Détails des exercices, pourcentages de travail et répétitions.
 
-## V2
-- Suivi de la Progression : Graphiques et visualisations pour suivre les progrès au fil du temps.
-- Mode hors ligne
+## Tableau de Bord des Athlètes
+- **Page Profil des Athlètes**
+  - Profils détaillés avec nom, prénom, poids, taille, âge, et catégorie.
+- **Page de Saisie et Visualisation des Max**
+  - Adaptation automatique de la programmation aux fiches des athlètes.
+  - Calcul automatique pour les montées en charge (par exemple, de 80% à 95%).
+- **Page Calculateur de Charges**
+  - Outil pour calculer les charges basées sur les pourcentages des maxima.
+
+## Tableau de Bord du Coach
+- **Accès aux Fiches des Athlètes**
+  - Filtres par poids, maxima, catégories, sexe.
+- **Bibliothèque d'Entraînements Enregistrés**
+  - Consultation et gestion des entraînements passés.
+- **Création et Publication d’Entraînements**
+  - Interface pour élaborer et partager les programmes d'entraînement.
+
+## Page Réglages
+- **Deconnexion**
+- **FAQ**
+- **Aide**
+- **Gestion du Compte**
+  - Téléchargement des données personnelles.
+  - Suppression du compte.
+- **Changement de Mot de Passe**
+
+## Notifications et Annonces
+- **Page Messages et Annonces Importants du Coach**
+  - Fonctionnalité de suivi des lectures "vu par".
+- **Annonces de Nouvelles Programmations d'Entraînement**
+  - Alertes pour les nouveaux programmes disponibles.
+
+### Fonctionnalités à Venir
+
+- **Mode Hors Ligne**
+  - Accès aux fonctionnalités sans connexion internet.
+- **Suivi de la Progression**
+  - Graphiques et visualisations pour suivre les progrès.
+- **Chat Intégré du Club**
+  - Communication en direct entre les membres.
+- **Light/Dark Mode**
+  - Adaptation de l'interface utilisateur pour confort visuel.
+- **Choix de la Langue**
+  - Personnalisation linguistique de l'application.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
