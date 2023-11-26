@@ -348,12 +348,3 @@ Checklist : Transformez les éléments de monitoring et de backups en une checkl
   Screenshot, carrousel tour tuto
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
-
-***
-
-# 10. Journal de Bord
-
-    Mises à Jour du Projet
-    Réflexions et Apprentissages
-
-<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
