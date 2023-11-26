@@ -17,7 +17,7 @@ L'application doit être distribué sur les plateformes iOS et Android. On aura 
 ## Public Cible 
 Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le Coach de ce club.
 
-## Fonctionnalités Principales : 
+## Fonctionnalités Principales
 
 ### <ins>Page Principale</ins>
 - **Visualisation de la Programmation d'Entraînement (Journal d’entraînements)**
@@ -54,8 +54,6 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
   - Fonctionnalité de suivi des lectures "vu par".
 - **Annonces de Nouvelles Programmations d'Entraînement**
   - Alertes pour les nouveaux programmes disponibles.
-
-***
 
 ## Fonctionnalités à Venir
 
