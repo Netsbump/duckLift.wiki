@@ -212,7 +212,7 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 - `is_read`: BOOLEAN
 - `date_created`: TIMESTAMP
 
-### MaxLifts (nouvelle table pour les maxima des athlètes)
+### MaxLifts 
 - `maxlift_id`: INT, PRIMARY KEY, AUTO_INCREMENT
 - `user_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
 - `exercise_name`: VARCHAR
