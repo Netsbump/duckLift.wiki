@@ -97,7 +97,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ### <ins>Authentification</ins>
 
-En tant qu'athlète, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder à mes informations d'entraînement et à mes progrès personnels.
+En tant qu'athlète ou coach, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder aux informations d'entraînement et à mes progrès personnels.
 
 ### <ins>Visualisation de la Programmation d'Entraînement</ins>
 
@@ -133,7 +133,7 @@ En tant qu'athlète, je veux un outil pour calculer les charges optimales basée
 
 ### <ins>Page de Saisie et Visualisation des Max</ins>
 
-En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour que le calculateur de charge puisse ajuster automatiquement les poids en fonction de ma programmation.
+En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque mouvement technique de l'haltérophilie, afin que le calculateur de charge puisse ajuster automatiquement les poids en fonction de ma programmation.
 
 ***
 
