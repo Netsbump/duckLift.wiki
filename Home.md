@@ -79,7 +79,6 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - [X] Modélisation des données
 - [ ] Wireframes
 - [ ] Maquettes 
-- [ ] Prototypage
 - [ ] Elaboration d'un backlog produit et utilisation de GitHub Projects.
 - [ ] Installation de l'environnement de dev (docker, CI/CD)
 - [ ] Dev Front et Back
@@ -156,11 +155,11 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 
 ***
 
-## Modélisation des Données 
+# Modélisation des Données
 
-### Conception préliminaire de la base de données et des modèles de données
+## Conception préliminaire de la base de données et des modèles de données
 
-### `Users`
+### Users
 - `user_id`: INT, PRIMARY KEY, AUTO_INCREMENT
 - `email`: VARCHAR
 - `password_hash`: VARCHAR
@@ -168,59 +167,67 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 - `created_at`: TIMESTAMP
 - `last_login`: TIMESTAMP
 
-### `Profiles`
+### Profiles
 - `profile_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `user_id`: INT, FOREIGN KEY REFERENCES `Users(user_id)`
+- `user_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
 - `full_name`: VARCHAR
 - `birth_date`: DATE
 - `weight`: DECIMAL
 - `height`: DECIMAL
 - `category`: VARCHAR
 
-### `Workouts`
+### Workouts
 - `workout_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `coach_id`: INT, FOREIGN KEY REFERENCES `Users(user_id)`
+- `coach_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
 - `title`: VARCHAR
 - `description`: TEXT
 - `date_published`: DATE
 
-### `Exercises`
+### Exercises
 - `exercise_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `workout_id`: INT, FOREIGN KEY REFERENCES `Workouts(workout_id)`
+- `workout_id`: INT, FOREIGN KEY REFERENCES Workouts(workout_id)
 - `name`: VARCHAR
 - `sets`: INT
 - `reps`: INT
 - `weight`: DECIMAL
 
-### `PerformanceRecords`
+### PerformanceRecords
 - `record_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `user_id`: INT, FOREIGN KEY REFERENCES `Users(user_id)`
-- `exercise_id`: INT, FOREIGN KEY REFERENCES `Exercises(exercise_id)`
+- `user_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
+- `exercise_id`: INT, FOREIGN KEY REFERENCES Exercises(exercise_id)
 - `achieved_reps`: INT
 - `achieved_weight`: DECIMAL
 - `date`: DATE
 
-### `Announcements`
+### Announcements
 - `announcement_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `coach_id`: INT, FOREIGN KEY REFERENCES `Users(user_id)`
+- `coach_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
 - `message`: TEXT
 - `date_published`: TIMESTAMP
 
-### `Notifications`
+### Notifications
 - `notification_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `user_id`: INT, FOREIGN KEY REFERENCES `Users(user_id)`
+- `user_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
 - `message`: TEXT
 - `is_read`: BOOLEAN
 - `date_created`: TIMESTAMP
 
+### MaxLifts (nouvelle table pour les maxima des athlètes)
+- `maxlift_id`: INT, PRIMARY KEY, AUTO_INCREMENT
+- `user_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
+- `exercise_name`: VARCHAR
+- `max_weight`: DECIMAL
+- `date_recorded`: DATE
+
 ## Relations
 
-- Un `User` peut avoir **un ou plusieurs** `Profiles`.
-- Un `Coach` peut publier **plusieurs** `Workouts`.
-- Un `Workout` contient **plusieurs** `Exercises`.
-- Un `User` peut avoir **plusieurs** `PerformanceRecords` pour différents `Exercises`.
-- Un `Coach` peut créer **plusieurs** `Announcements`.
-- Un `User` peut recevoir **plusieurs** `Notifications`.
+- Un `User` peut avoir un `Profile`.
+- Un `Coach` peut publier plusieurs `Workouts`.
+- Un `Workout` contient plusieurs `Exercises`.
+- Un `User` peut avoir plusieurs `PerformanceRecords` pour différents `Exercises`.
+- Un `Coach` peut créer plusieurs `Announcements`.
+- Un `User` peut recevoir plusieurs `Notifications`.
+- Un `User` peut avoir plusieurs `MaxLifts` pour différents `Exercises`.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
@@ -230,9 +237,8 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 
 ## Wireframes 
 ## Maquettes
-## Prototypage
 
-A venir : inclure des images de wireframes ou de maquettes. Ajout d'un lien vers Figma.
+A venir : inclure des images de wireframes et/ou de maquettes. Ajout d'un lien vers Figma.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
