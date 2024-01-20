@@ -263,7 +263,7 @@ Fournir des détails sur les standards de codage et les meilleures pratiques ado
 - Back-End : .NET, Entity Framework Core, LINQ, Duende Identity Server.
 - Base de Données : PostgreSQL.
 - CI/CD : Docker, Docker Compose, GitHub Actions (Ou Jenkins).
-- Gestion de projet : Github projects
+- Gestion de projet : Notion
 - Qualité du Code : Eslint, Prettier, SonarQube.
 
 ## Back-End : .NET (à revoir)
