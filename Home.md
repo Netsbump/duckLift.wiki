@@ -2,9 +2,9 @@
 
 Bienvenue sur le Wiki de DuckLift
 
-DuckLift est une application mobile conçue pour simplifier et améliorer la visualisation et le suivi des programmes d'haltérophilie pour les membres de mon club. Cette application permet aux athlètes de consulter facilement leurs programmes, leurs progressions et de recevoir des annonces du coach directement sur leur téléphone.
+DuckLift est une application web et mobile conçue pour simplifier et améliorer la visualisation et le suivi des programmes d'haltérophilie pour les membres de mon club. Cette application permet aux athlètes de consulter facilement leurs programmes, leurs progressions et de recevoir des annonces du coach via l'application mobile. Le coach pourra paramétrer et définir les entrainements via l'application web. 
 
-L'application vise également à enrichir ma maîtrise de certaines technologies en consolidant mes compétences existantes et en en explorant de nouvelles.
+Ce projet vise à enrichir ma maîtrise de certaines technologies en consolidant mes compétences existantes et en en explorant de nouvelles.
 
 # 1. Vue d'Ensemble du Projet
 
@@ -12,7 +12,8 @@ L'application vise également à enrichir ma maîtrise de certaines technologies
 Le projet est la réalisation d'un projet complet incluants : la conception logiciel, le design ui/ux, le front-end, le backend, la persistance des données en incluant les divers tests et respectant la sécurité des informations des utilisateurs.
 
 ## Contraintes Techniques
-L'application doit être distribué sur les plateformes iOS et Android. On aura donc essentiellement un rendu mobile, mais il faudra aussi garder en tête qu'un affiche sur tablette est possible.
+La Web App doit être full responsive et intégrer les normes d'accessibilité. Elle doit être supporté sur les principaux navigateurs. 
+L'application mobile doit être distribué sur les plateformes iOS et Android. On aura donc essentiellement un rendu mobile, mais il faudra aussi garder en tête qu'un affiche sur tablette est possible.
 
 ## Public Cible 
 Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le Coach de ce club.
@@ -23,7 +24,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - **Visualisation de la Programmation d'Entraînement (Journal d’entraînements)**
   - Détails des exercices, pourcentages de travail et répétitions.
 
-### <ins>Tableau de Bord des Athlètes</ins>
+### <ins>Tableau de Bord des Athlètes (App Mobile Only)</ins>
 - **Page Profil des Athlètes**
   - Profils détaillés avec nom, prénom, poids, taille, âge, et catégorie.
 - **Page de Saisie et Visualisation des Max**
@@ -32,15 +33,17 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - **Page Calculateur de Charges**
   - Outil pour calculer les charges basées sur les pourcentages des maxima.
 
-### <ins>Tableau de Bord du Coach</ins>
+### <ins>Tableau de Bord du Coach (Web App Only) </ins>
 - **Accès aux Fiches des Athlètes**
   - Filtres par poids, maxima, catégories, sexe.
-- **Bibliothèque d'Entraînements Enregistrés**
-  - Consultation et gestion des entraînements passés.
-- **Création et Publication d’Entraînements**
-  - Interface pour élaborer et partager les programmes d'entraînement.
+- **Création et visualisation d'une Bibliothèque d'Exercices**
+  - Interface pour élaborer, consulter et gérer une bibliothèque d'exercices.
+- **Planification et visualisation des entrainements**.
+  - Interface pour consulter un planning avec une visualisation jour/semaine/mois des entrainements prévus pour les athlètes
+- **Vie du club**
+  - Interface pour publier des annonces concernant le club (compétitions à venir, informations générales...)
 
-### <ins>Page Réglages</ins>
+### <ins>Page Réglages </ins>
 - **Deconnexion**
 - **FAQ**
 - **Aide**
@@ -49,13 +52,13 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
   - Suppression du compte.
 - **Changement de Mot de Passe**
 
-### <ins>Notifications et Annonces</ins>
+### <ins>Notifications et Annonces </ins>
 - **Page Messages et Annonces Importants du Coach**
   - Fonctionnalité de suivi des lectures "vu par".
 - **Annonces de Nouvelles Programmations d'Entraînement**
   - Alertes pour les nouveaux programmes disponibles.
 
-## Fonctionnalités à Venir
+## Fonctionnalités futures
 
 - **Mode Hors Ligne**
   - Accès aux fonctionnalités sans connexion internet.
@@ -67,6 +70,10 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
   - Adaptation de l'interface utilisateur pour confort visuel.
 - **Choix de la Langue**
   - Personnalisation linguistique de l'application.
+- **Envoi d'Emails** 
+  - Pour les invitations et notifications.
+- **Création d'Événements** 
+  - Interface pour saisir les informations de l'événement (titre, description, date, lieu).
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
@@ -78,10 +85,11 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - [X] Schéma de conception de l'architecture de l'application simplifié
 - [X] Modélisation des données
 - [ ] Wireframes
-- [ ] Maquettes 
 - [ ] Elaboration d'un backlog produit et utilisation de GitHub Projects.
-- [ ] Installation de l'environnement de dev (docker, CI/CD)
-- [ ] Dev Front et Back
+- [X] Creation des repos GitHub
+- [ ] Dev Front Web App (Coach)
+- [ ] Dev Back 
+- [ ] Dev Front Mobile App (Athlètes)
 - [ ] Tests
 - [ ] Déploiement
 - [ ] Livraison
@@ -136,7 +144,7 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 
 ***
 
-## Architecture du Système 
+## Architecture du Système (à revoir)
 
 ```markdown
 +-------------------+       +-------------------+       +-------------------+
@@ -236,7 +244,6 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 # 4. Interface Utilisateur et UX
 
 ## Wireframes 
-## Maquettes
 
 A venir : inclure des images de wireframes et/ou de maquettes. Ajout d'un lien vers Figma.
 
@@ -246,27 +253,33 @@ A venir : inclure des images de wireframes et/ou de maquettes. Ajout d'un lien v
 
 # 5. Développement
 
-Environnement de Développement : VsCode, Visual Studio 2022
+Environnement de Développement : VsCode
 
 ## Guidelines 
 Fournir des détails sur les standards de codage et les meilleures pratiques adoptées. (guides de style de code, des conventions de nommage)
 
 ## Intégration des Technologies 
-- Front-End : React Native, TypeScript, Expo, Chakra UI, TanStack Query, pandaCSS, React Paper (ou MUI), Storybooks, Zustand (state) et Immer, Library Mouse Events, Touch Event : https://use-gesture.netlify.app/ 
+- Front-End : React, React Router, React Native, TypeScript, Expo, Chakra UI, TanStack Query, pandaCSS, React Paper (ou MUI), Storybooks, Zustand (state) et Immer, Library Mouse Events, Touch Event : https://use-gesture.netlify.app/ 
 - Back-End : .NET, Entity Framework Core, LINQ, Duende Identity Server.
 - Base de Données : PostgreSQL.
 - CI/CD : Docker, Docker Compose, GitHub Actions (Ou Jenkins).
 - Gestion de projet : Github projects
 - Qualité du Code : Eslint, Prettier, SonarQube.
 
-## Back-End .NET
+## Back-End : .NET (à revoir)
   - Intégration des Design Patterns : Utilisation de modèles tels que Repository, Unit of Work, Singleton, et Factory pour structurer le code de manière efficace et maintenable.
   - API et Logique Métier : Développement de l'API (RESTful) en .NET, implémentation de la logique métier, utilisation de LINQ pour les interactions avec la base de données.
   - Authentification : Intégration de Duende Identity Server pour la gestion de l'authentification et de l'autorisation.
 
-## Front-End React Native
+## Front-End App mobile : React Native
 
-  - Interface Utilisateur : Construction des vues en React Native, en utilisant des composants pour un design réactif et accessible.
+  - Interface Utilisateur (Athlètes) : Construction des vues en React Native, en utilisant des composants pour un design réactif et accessible.
+  - Intégration avec le Back-End : Connexion du front-end au back-end via les API RESTful.
+  - Accessibilité : RGAA 
+
+## Front-end Wep App : React 
+
+  - Interface Utilisateur (Coach) : Construction des vues en React, en utilisant des composants pour un design réactif et accessible.
   - Intégration avec le Back-End : Connexion du front-end au back-end via les API RESTful.
   - Accessibilité : RGAA 
 
