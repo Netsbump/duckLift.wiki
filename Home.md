@@ -245,7 +245,7 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 
 ## Wireframes 
 
-A venir : inclure des images de wireframes et/ou de maquettes. Ajout d'un lien vers Figma.
+Disponibles sur le notion du projet : url 
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
