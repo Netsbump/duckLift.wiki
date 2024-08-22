@@ -24,7 +24,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - **Visualisation de la Programmation d'Entraînement (Journal d’entraînements)**
   - Détails des exercices, pourcentages de travail et répétitions.
 
-### <ins>Tableau de Bord des Athlètes (App Mobile Only)</ins>
+### <ins>Tableau de Bord des Athlètes</ins>
 - **Page Profil des Athlètes**
   - Profils détaillés avec nom, prénom, poids, taille, âge, et catégorie.
 - **Page de Saisie et Visualisation des Max**
@@ -33,7 +33,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - **Page Calculateur de Charges**
   - Outil pour calculer les charges basées sur les pourcentages des maxima.
 
-### <ins>Tableau de Bord du Coach (Web App Only) </ins>
+### <ins>Tableau de Bord du Coach</ins>
 - **Accès aux Fiches des Athlètes**
   - Filtres par poids, maxima, catégories, sexe.
 - **Création et visualisation d'une Bibliothèque d'Exercices**
@@ -82,14 +82,13 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 # 2. Planification et Roadmap
 
 - [X] Création de user stories 
-- [X] Schéma de conception de l'architecture de l'application simplifié
-- [X] Modélisation des données
+- [ ] Schéma de conception de l'architecture de l'application simplifié
+- [ ] Modélisation des données
 - [ ] Wireframes
-- [ ] Elaboration d'un backlog produit et utilisation de GitHub Projects.
 - [X] Creation des repos GitHub
-- [ ] Dev Front Web App (Coach)
-- [ ] Dev Back 
-- [ ] Dev Front Mobile App (Athlètes)
+- [ ] Dev Front Web App 
+- [ ] Dev Back Api et BDD
+- [ ] Dev Front Mobile App 
 - [ ] Tests
 - [ ] Déploiement
 - [ ] Livraison
@@ -104,7 +103,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ### <ins>Authentification</ins>
 
-En tant qu'athlète ou coach, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder aux informations d'entraînement et à mes progrès personnels.
+En tant qu'athlète ou coach, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder aux informations d'entraînement et à mes progrès personnels. La création d'un compte nécessite la saisie du code du club d'haltérophilie.
 
 ### <ins>Visualisation de la Programmation d'Entraînement</ins>
 
@@ -151,8 +150,9 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 |                   |       |                   |       |                   |
 |    Frontend       |       |     Backend       |       |  Base de Données  |
 |                   |       |                   |       |                   |
-|  - React Native   |       |  - .NET Core API  |       |  - PostgreSQL     |
-|  - Expo           |       |                   |       |                   |
+|  - React (SPA)    |       |  - Nest.js (API)  |       |  - PostgreSQL     |
+|  - Expo   
+|  - React Native   |       |                   |       |                   |
 |                   |       |                   |       |                   |
 +-------------------+       +-------------------+       +-------------------+
          |                          |                           |
@@ -259,34 +259,33 @@ Environnement de Développement : VsCode
 Fournir des détails sur les standards de codage et les meilleures pratiques adoptées. (guides de style de code, des conventions de nommage)
 
 ## Intégration des Technologies 
-- Front-End : React, React Router, React Native, TypeScript, Expo, Chakra UI, TanStack Query, pandaCSS, React Paper (ou MUI), Storybooks, Zustand (state) et Immer, Library Mouse Events, Touch Event : https://use-gesture.netlify.app/ 
-- Back-End : .NET, Entity Framework Core, LINQ, Duende Identity Server.
+- Front-End : React, React Router, React Native, TypeScript, Expo, Chakra UI, TanStack Query, React Paper (ou MUI), Storybooks, Zustand (si besoin) et Immer, Library Mouse Events, Touch Event : https://use-gesture.netlify.app/ 
+- Back-End : Nest.js.
 - Base de Données : PostgreSQL.
-- CI/CD : Docker, Docker Compose, GitHub Actions (Ou Jenkins).
+- CI/CD : Docker, Docker Compose, GitHub Actions.
 - Gestion de projet : Notion
 - Qualité du Code : Eslint, Prettier, SonarQube.
 
-## Back-End : .NET (à revoir)
+## Back-End : Nest.js
   - Intégration des Design Patterns : Utilisation de modèles tels que Repository, Unit of Work, Singleton, et Factory pour structurer le code de manière efficace et maintenable.
-  - API et Logique Métier : Développement de l'API (RESTful) en .NET, implémentation de la logique métier, utilisation de LINQ pour les interactions avec la base de données.
-  - Authentification : Intégration de Duende Identity Server pour la gestion de l'authentification et de l'autorisation.
+  - API et Logique Métier : Développement de l'API (RESTful) en Nest.js, implémentation de la logique métier.
 
 ## Front-End App mobile : React Native
 
-  - Interface Utilisateur (Athlètes) : Construction des vues en React Native, en utilisant des composants pour un design réactif et accessible.
-  - Intégration avec le Back-End : Connexion du front-end au back-end via les API RESTful.
+  - Interface Utilisateur: Construction des vues en React Native, en utilisant des composants pour un design réactif et accessible.
+  - Intégration avec le Back-End : Connexion du front-end au back-end via l'API RESTful.
   - Accessibilité : RGAA 
 
 ## Front-end Wep App : React 
 
-  - Interface Utilisateur (Coach) : Construction des vues en React, en utilisant des composants pour un design réactif et accessible.
-  - Intégration avec le Back-End : Connexion du front-end au back-end via les API RESTful.
+  - Interface Utilisateur: Construction des vues en React, en utilisant des composants pour un design réactif et accessible.
+  - Intégration avec le Back-End : Connexion du front-end au back-end via l'API RESTful.
   - Accessibilité : RGAA 
 
 ## Sécurité
 
   - Sécurité : Assurer la sécurité des données utilisateur et des communications entre le client et le serveur. Définition des méthodes et outils utilisés pour sécuriser l'application dans la documentation.
-  - Authentification / Autorisation : Intégration de Duende Identity Server pour l'authentification et l'autorisation.
+  - Authentification / Autorisation : Intégration d'un systeme robuste d'authentification et d'autorisation
 
 ## Performance
 
@@ -303,7 +302,7 @@ Fournir des détails sur les standards de codage et les meilleures pratiques ado
 Élaborez sur les types de tests effectués et comment ils sont intégrés dans le processus de développement.
 
 ## Outils de Test
-- Tests Unitaires :  Utilisation des frameworks comme xUnit ou NUnit (pour le Back-end) et Jest ou React Testing Library pour les composants Front-End.
+- Tests Unitaires : Vitest/React Testing Library pour les composants Front-End.
 - Tests d'Intégration : Vérification de l'interaction entre différents modules et services.
 - Tests E2E : Utilisation Playwright pour simuler des scénarios utilisateur complets
 
@@ -314,7 +313,7 @@ Fournir des détails sur les standards de codage et les meilleures pratiques ado
 # 7. Déploiement et Maintenance
 
 ## Processus de Déploiement : 
-  - CI/CD : Mise en place d'un pipeline d'intégration continue et de déploiement continu avec GitHub Actions (ou Jenkins).
+  - CI/CD : Mise en place d'un pipeline d'intégration continue et de déploiement continu avec GitHub Actions.
   - Stratégies de Déploiement : Déployer l'application sur des plateformes cloud telles que Heroku, Vercel ou Netlify.
 
 ## Environnements de Staging et Production : 
