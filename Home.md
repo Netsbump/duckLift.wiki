@@ -23,21 +23,19 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 ### <ins>Page Principale</ins>
 - **Visualisation de la Programmation d'Entraînement (Journal d’entraînements)**
   - Détails des exercices, pourcentages de travail et répétitions.
+  - Affichage par calcul automatique des poids à adapter pour les montées en charge (par exemple, de 80% à 95%) en fonction de l'Athlète.
 
 ### <ins>Tableau de Bord des Athlètes</ins>
 - **Page Profil des Athlètes**
   - Profils détaillés avec nom, prénom, poids, taille, âge, et catégorie.
 - **Page de Saisie et Visualisation des Max**
-  - Adaptation automatique de la programmation aux fiches des athlètes.
-  - Calcul automatique pour les montées en charge (par exemple, de 80% à 95%).
-- **Page Calculateur de Charges**
-  - Outil pour calculer les charges basées sur les pourcentages des maxima.
+  - Pour l'adaptation automatique de la programmation aux fiches des athlètes.
 
 ### <ins>Tableau de Bord du Coach</ins>
 - **Accès aux Fiches des Athlètes**
   - Filtres par poids, maxima, catégories, sexe.
-- **Création et visualisation d'une Bibliothèque d'Exercices**
-  - Interface pour élaborer, consulter et gérer une bibliothèque d'exercices.
+- **Création et visualisation d'une Bibliothèque d'Exercices/Complex/Entrainements**
+  - Interface pour élaborer, consulter et gérer une bibliothèque d'exercices, de complex (série ordonnée d'exercices) et/ou de séance d'entrainement     complet (combinaison d'exercices et de complex).
 - **Planification et visualisation des entrainements**.
   - Interface pour consulter un planning avec une visualisation jour/semaine/mois des entrainements prévus pour les athlètes
 - **Vie du club**
