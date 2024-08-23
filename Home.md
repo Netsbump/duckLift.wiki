@@ -54,24 +54,22 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - **Page Messages et Annonces Importants du Coach**
   - Fonctionnalité de suivi des lectures "vu par".
 - **Annonces de Nouvelles Programmations d'Entraînement**
-  - Alertes pour les nouveaux programmes disponibles.
+  - Alertes pour les nouveaux programmes disponibles (notifications dans l'app ou par email).
 
 ## Fonctionnalités futures
 
-- **Mode Hors Ligne**
-  - Accès aux fonctionnalités sans connexion internet.
-- **Suivi de la Progression**
-  - Graphiques et visualisations pour suivre les progrès.
-- **Chat Intégré du Club**
-  - Communication en direct entre les membres.
-- **Light/Dark Mode**
-  - Adaptation de l'interface utilisateur pour confort visuel.
-- **Choix de la Langue**
-  - Personnalisation linguistique de l'application.
-- **Envoi d'Emails** 
-  - Pour les invitations et notifications.
 - **Création d'Événements** 
   - Interface pour saisir les informations de l'événement (titre, description, date, lieu).
+- **Suivi de la Progression**
+  - Graphiques et visualisations pour suivre les progrès.
+- **Mode Hors Ligne**
+  - Accès aux fonctionnalités sans connexion internet.
+- **Light/Dark Mode**
+  - Adaptation de l'interface utilisateur pour confort visuel.
+- **Chat Intégré du Club**
+  - Communication en direct entre les membres.
+- **Choix de la Langue**
+  - Personnalisation linguistique de l'application.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
@@ -87,9 +85,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - [ ] Dev Front Web App 
 - [ ] Dev Back Api et BDD
 - [ ] Dev Front Mobile App 
-- [ ] Tests
 - [ ] Déploiement
-- [ ] Livraison
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
@@ -121,7 +117,7 @@ En tant qu'athlète, je veux recevoir des annonces et messages importants du coa
 
 ### <ins>Tableau de Bord du Coach</ins>
 
-En tant que coach, je veux avoir un tableau de bord pour accéder aux bibliothèques d'entraînements et aux fiches des athlètes, afin de gérer plus efficacement l'entraînement de mon équipe.
+En tant que coach, je veux avoir un tableau de bord pour accéder aux bibliothèques d'entraînements et aux fiches des athlètes, afin de gérer plus efficacement l'entraînement de mon équipe. Je veux pouvoir les attribuer à un ou plusieurs athlètes et définir la date de l'entrainement. 
 
 ### <ins>Notifications et Annonces</ins>
 
@@ -130,10 +126,6 @@ En tant qu'athlète, je veux recevoir des notifications pour les mises à jour i
 ### <ins>Programmation Personnalisée</ins>
 
 En tant qu'athlète, je veux que la programmation s'adapte automatiquement à ma fiche (pour les poids), pour que je puisse optimiser mon entraînement en fonction de mes capacités actuelles.
-
-### <ins>Calculateur de Charges</ins>
-
-En tant qu'athlète, je veux un outil pour calculer les charges optimales basées sur les pourcentages de mes maxima, afin de maximiser mon entraînement en toute sécurité.
 
 ### <ins>Page de Saisie et Visualisation des Max</ins>
 
