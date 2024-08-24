@@ -22,7 +22,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## Flux d'interaction
 
-### 1. Accéder à son entraînement personnalisé
+1. <ins>Accéder à son entraînement personnalisé</ins>
 
 - L'Athlète ouvre l'application et accède à la section "Entraînements"
 - L'Athlète sélectionne une date spécifique
