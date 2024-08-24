@@ -29,16 +29,22 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - L'**athlète** sélectionne un **entrainement**
 - Le système récupère **l'entraînement** correspondant à la **date choisie**
 - Le système charge le détail des éléments de **l'entraînement** (**répétitions**, **charges**, **temps de repos**, etc.)
-- Le système affiche pour chaque *exercice** ou **bloc d'exercices** les charges en kilos que l'**athlète** doit utiliser basées sur le **pourcentage** du **Maxima** souhaité par le **coach**
+- Le système affiche pour chaque **exercice** ou **bloc d'exercices** les charges en kilos que l'**athlète** doit utiliser basées sur le **pourcentage** du **maximum** souhaité par le **coach**
 
-### 2. <ins>Gestion des maxima</ins>
+### 2. <ins>Gestion des maximums</ins>
 
-- L'Athlète accède à la section "Mes Maxima"
-- Le système affiche la liste des Mouvements pour lesquels l'Athlète a des Maxima enregistrés
-- L'Athlète sélectionne un Mouvement à mettre à jour
-- L'Athlète entre la nouvelle valeur du Maximum pour ce Mouvement
-- Le système enregistre le nouveau Maximum avec la date actuelle
-- Le système met à jour l'historique des Maxima pour ce Mouvement
+- L'**athlète** accède à la section des **maximums**
+- Le système affiche la liste des **exercices** pour lesquels l'**athlète** a des **maximums** enregistrés
+- Si l**athlète** souhaite modifier **maximums** : 
+  - L'**athlète** sélectionne un **exercice** à mettre à jour
+  - L'**athlète** entre la nouvelle valeur du Maximum pour cet **exercice**
+  - Le système enregistre le nouveau **maximums** avec la **date actuelle**
+  - Le système met à jour l'historique des **maximums** pour cet **exercice**
+- Si l**athlète** souhaite ajouter un nouveau **maximums** à un **exercice** : 
+  - L'**athlète** sélectionne l'ajout d'un nouveau **maximum** à créer 
+  - Le système propose à **athlète** de choisir l'**exercice** parmi la liste d'**exercices** disponibles
+  - L'**athlète** selectionne l'**exercice** et saisie le **maximum** en kilos
+  - Le système enregistre le nouveau **maximums** pour l'**exercice** avec la **date actuelle**
 
 ### 3. <ins>Visualisation du calendrier de la programmation globale</ins>
 
