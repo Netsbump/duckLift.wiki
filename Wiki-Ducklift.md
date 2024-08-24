@@ -43,7 +43,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Le système enregistre le nouveau Maximum avec la date actuelle
 - Le système met à jour l'historique des Maxima pour ce Mouvement
 
-3. Visualisation de calendrier de la programmation globale
+3. Visualisation du calendrier de la programmation globale
 
 - L'Athlète accède à la section "Programmation"
 - Le système récupère la Programmation actuelle de l'Athlète
