@@ -24,8 +24,8 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ### 1. <ins>Accéder à son entraînement personnalisé</ins>
 
-- L'Athlète ouvre l'application et accède à la section "Entraînements"
-- L'Athlète sélectionne une date spécifique
+- L'**Athlète** ouvre l'application et accède à la section **Entraînements**
+- L'**Athlète** sélectionne une date spécifique
 - Le système récupère l'Entraînement correspondant à la date choisie
 - Le système charge les Éléments d'Entraînement (Exercices individuels et Complexes)
 - Pour chaque Élément d'Entraînement :
@@ -54,7 +54,17 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ### 4. <ins>Création d'un entraînement (pour le Coach)</ins>
 
-- Le Coach accède à la section "Créer un Entraînement"
+- Le Coach accède à la page "Entraînement"
+- Le Coach accède à une vue lui présentant des listes de mouvements, exercices, complexes et entrainements sous forme d'onglets.
+- Pour chaque onglet il sera possible de sélectionner un élément de la liste pour le modifier ou le supprimer.
+- Pour chaque onglet il sera possible de créer un élément.
+- Le Coach choisi s'il souhaite créer un mouvement, un exercice, un complexe ou un entrainement.
+- Si création d'un mouvement : 
+  - Le Coach saisi le nom du mouvement.
+  - Le Coach valide la création du mouvement. 
+- Si création d'un entrainement : 
+  - Le Coach saisi un mouvement parmi la liste des mouvements existant
+  - Le Coach 
 - Le Coach sélectionne une date pour l'Entraînement
 - Le Coach ajoute des Éléments d'Entraînement :
   - Il peut choisir des Exercices individuels de la Bibliothèque d'Exercices
@@ -67,8 +77,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Le Coach peut réordonner les Éléments d'Entraînement
 - Le Coach assigne l'Entraînement à un ou plusieurs Athlètes
 - Le système enregistre l'Entraînement dans la Programmation des Athlètes sélectionnés
-
-### 5. <ins>Création d'un Complexe (pour le Coach)</ins>
+- Création d'un Complexe (pour le Coach)</ins>
 - Le Coach accède à la section "Créer un Complexe"
 - Le Coach donne un nom au nouveau Complexe
 - Le Coach sélectionne une série d'Exercices de la Bibliothèque d'Exercices
@@ -77,6 +86,28 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
   - Le nombre de répétitions
 - Le Coach peut réordonner les Exercices dans le Complexe
 - Le système enregistre le nouveau Complexe dans la Bibliothèque d'Exercices
+
+### 5. <ins>Gestion des profils</ins>
+
+- L'utilisateur (Athlète ou Coach) se connecte à l'application
+- L'utilisateur accède à la section "Mon Profil"
+- Le système affiche les informations actuelles du profil :
+  - Informations de base (nom, prénom, date de naissance)
+  - Rôle (Athlète ou Coach)
+  - Club affilié
+  - Pays
+  - Avatar (image)
+  - Dernière connexion
+- Si l'utilisateur est un Athlète, le système affiche également :
+  - Statut de compétiteur (niveau : régional, national, rookie)
+  - Catégorie de sexe pour la compétition
+  - Catégorie de poids pour la compétition
+  - Mesures physiques (poids, taille)
+  - Coach associé
+- L'utilisateur peut modifier ses informations personnelles
+- Si l'utilisateur est un Coach, il peut :
+  - Voir la liste de ses Athlètes associés
+  - Ajouter ou retirer des Athlètes de sa liste
 
 ## Fonctionnalités Principales
 
