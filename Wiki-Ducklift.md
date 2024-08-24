@@ -18,7 +18,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## Diagramme des cas d'usages
 <br/>
-<img src="https://github.com/Netsbump/duckLift/blob/main/Diagramme_useCases_ducklift.png" alt="uml_use_cases">
+<img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/UseCases_Ducklift.png" alt="uml_use_cases">
 
 ## Fonctionnalités Principales
 
