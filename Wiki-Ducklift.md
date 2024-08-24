@@ -17,7 +17,7 @@ L'application mobile doit être distribué sur les plateformes iOS et Android. O
 Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le Coach de ce club.
 
 ## Diagramme des cas d'usages
-
+[UML Use Cases Diagram](https://github.com/Netsbump/duckLift/blob/main/Diagramme_useCases_ducklift.png)
 
 ## Fonctionnalités Principales
 
