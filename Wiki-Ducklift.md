@@ -52,19 +52,25 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Pour chaque jour, le système affiche un résumé de l'Entraînement (catégories principales travaillées)
 - L'Athlète peut sélectionner un jour spécifique pour voir les détails de l'Entraînement
 
-### 4. <ins>Création d'un entraînement (pour le Coach)</ins>
+### 4. <ins>Gestion des entraînement (pour le Coach)</ins>
 
-- Le Coach accède à la page "Entraînement"
-- Le Coach accède à une vue lui présentant des listes de mouvements, exercices, complexes et entrainements sous forme d'onglets.
+- Le **Coach** accède à la page permettant de gérer les **Entraînements**
+- Le **Coach** accède à une vue lui présentant des listes d'**exercices**, **bloc d'exercices** et **entrainements** sous forme d'onglets.
 - Pour chaque onglet il sera possible de sélectionner un élément de la liste pour le modifier ou le supprimer.
 - Pour chaque onglet il sera possible de créer un élément.
-- Le Coach choisi s'il souhaite créer un mouvement, un exercice, un complexe ou un entrainement.
-- Si création d'un mouvement : 
-  - Le Coach saisi le nom du mouvement.
-  - Le Coach valide la création du mouvement. 
-- Si création d'un entrainement : 
-  - Le Coach saisi un mouvement parmi la liste des mouvements existant
-  - Le Coach 
+- Le **Coach** choisi s'il souhaite créer un **exercice**, un **bloc d'exercices** spécifique ou un **entrainement** complet.
+- Si création d'un **exercice** : 
+  - Le **Coach** saisi le nom de l'**exercice**.
+  - Le **Coach** peut ajouter une **vidéo** de démonstration du **exercice**.
+  - Le **Coach** peut ajouter une description spécifique à l'**exercice**.
+  - Le **Coach** peut ajouter le nom anglais de l'**exercice** s'il y a lieu d'être.
+  - Le **Coach** valide la création de l'**exercice**. 
+- Si création d'un **bloc d'exercices** : 
+  - Le Coach choisi le type de **bloc d'exercices** à réaliser parmi une liste de type de blocs possibles (ex: Renforcement, Arraché, Epaulé-jetté, AMRAP, TABATA, etc.).
+  - Le Coach peut choisir d'ajouter une description pour la réalisation d'un **bloc d'exercices**. (ex: commentaire, point d'attention)
+  - Le Coach choisi au minimum deux **exercices** parmi la liste des **exercices** existants dans la bibliothèque d'**exercice**.
+  - Le Coach choisi l'ordre d'exécution des **exercices**.
+  - Le Coach peut choisir d'a
 - Le Coach sélectionne une date pour l'Entraînement
 - Le Coach ajoute des Éléments d'Entraînement :
   - Il peut choisir des Exercices individuels de la Bibliothèque d'Exercices
