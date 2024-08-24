@@ -16,6 +16,9 @@ L'application mobile doit être distribué sur les plateformes iOS et Android. O
 ## Public Cible 
 Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le Coach de ce club.
 
+## Diagramme des cas d'usages
+
+
 ## Fonctionnalités Principales
 
 ### <ins>Page Principale</ins>
