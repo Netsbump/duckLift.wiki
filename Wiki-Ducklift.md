@@ -20,6 +20,64 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 <br/>
 <img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/UseCases_Ducklift.png" alt="uml_use_cases">
 
+## Flux d'interaction
+
+1. Accéder à son entraînement personnalisé
+
+- L'Athlète ouvre l'application et accède à la section "Entraînements"
+- L'Athlète sélectionne une date spécifique
+- Le système récupère l'Entraînement correspondant à la date choisie
+- Le système charge les Éléments d'Entraînement (Exercices individuels et Complexes)
+- Pour chaque Élément d'Entraînement :
+  - Si c'est un Exercice, le système récupère le Mouvement et la Catégorie associés
+  - Si c'est un Complexe, le système récupère la série d'Exercices qui le compose
+- Le système calcule les charges en pourcentage basées sur les Maxima actuels de l'Athlète
+- Le système affiche l'Entraînement complet avec tous les détails (répétitions, charges, temps de repos, etc.)
+
+2. Gestion des maxima
+
+- L'Athlète accède à la section "Mes Maxima"
+- Le système affiche la liste des Mouvements pour lesquels l'Athlète a des Maxima enregistrés
+- L'Athlète sélectionne un Mouvement à mettre à jour
+- L'Athlète entre la nouvelle valeur du Maximum pour ce Mouvement
+- Le système enregistre le nouveau Maximum avec la date actuelle
+- Le système met à jour l'historique des Maxima pour ce Mouvement
+
+3. Visualisation de calendrier de la programmation globale
+
+- L'Athlète accède à la section "Programmation"
+- Le système récupère la Programmation actuelle de l'Athlète
+- Le système affiche un calendrier avec les Entraînements prévus
+- L'Athlète peut naviguer entre les semaines
+- Pour chaque jour, le système affiche un résumé de l'Entraînement (catégories principales travaillées)
+- L'Athlète peut sélectionner un jour spécifique pour voir les détails de l'Entraînement
+
+4. Création d'un entraînement (pour le Coach)
+
+- Le Coach accède à la section "Créer un Entraînement"
+- Le Coach sélectionne une date pour l'Entraînement
+- Le Coach ajoute des Éléments d'Entraînement :
+  - Il peut choisir des Exercices individuels de la Bibliothèque d'Exercices
+  - Il peut sélectionner ou créer des Complexes
+- Pour chaque Élément d'Entraînement, le Coach spécifie :
+  - Le nombre de répétitions
+  - Le pourcentage de charge (basé sur le Maximum de l'Athlète)
+  - Le temps de repos
+  - La durée (si applicable)
+- Le Coach peut réordonner les Éléments d'Entraînement
+- Le Coach assigne l'Entraînement à un ou plusieurs Athlètes
+- Le système enregistre l'Entraînement dans la Programmation des Athlètes sélectionnés
+
+5. Création d'un Complexe (pour le Coach)
+- Le Coach accède à la section "Créer un Complexe"
+- Le Coach donne un nom au nouveau Complexe
+- Le Coach sélectionne une série d'Exercices de la Bibliothèque d'Exercices
+- Pour chaque Exercice dans le Complexe, le Coach spécifie :
+  - L'ordre dans le Complexe
+  - Le nombre de répétitions
+- Le Coach peut réordonner les Exercices dans le Complexe
+- Le système enregistre le nouveau Complexe dans la Bibliothèque d'Exercices
+
 ## Fonctionnalités Principales
 
 ### <ins>Page Principale</ins>
