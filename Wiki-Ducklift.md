@@ -35,7 +35,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 - L'**athlète** accède à la section des **maximums**
 - Le système affiche la liste des **exercices** pour lesquels l'**athlète** a des **maximums** enregistrés
-- Si l**athlète** souhaite modifier **maximums** : 
+- Si l'**athlète** souhaite modifier **maximums** : 
   - L'**athlète** sélectionne un **exercice** à mettre à jour
   - L'**athlète** entre la nouvelle valeur du Maximum pour cet **exercice**
   - Le système enregistre le nouveau **maximums** avec la **date actuelle**
@@ -43,39 +43,39 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Si l**athlète** souhaite ajouter un nouveau **maximums** à un **exercice** : 
   - L'**athlète** sélectionne l'ajout d'un nouveau **maximum** à créer 
   - Le système propose à **athlète** de choisir l'**exercice** parmi la liste d'**exercices** disponibles
-  - L'**athlète** selectionne l'**exercice** et saisie le **maximum** en kilos
+  - L'**athlète** sélectionne l'**exercice** et saisie le **maximum** en kilos
   - Le système enregistre le nouveau **maximums** pour l'**exercice** avec la **date actuelle**
 
 ### 3. <ins>Visualisation du calendrier de la programmation globale</ins>
 
-- L'Athlète accède à la section "Programmation"
-- Le système récupère la Programmation actuelle de l'Athlète
-- Le système affiche un calendrier avec les Entraînements prévus
-- L'Athlète peut naviguer entre les semaines
-- Pour chaque jour, le système affiche un résumé de l'Entraînement (catégories principales travaillées)
-- L'Athlète peut sélectionner un jour spécifique pour voir les détails de l'Entraînement
+- L'**athlète** accède à la section **programmation**
+- Le système récupère la **programmation** actuelle de l'**athlète**
+- Le système affiche un **calendrier** avec les **entraînements** prévus par le **coach**
+- L'**athlète** peut naviguer entre les semaines/mois/année
+- Pour chaque jour, le système affiche un résumé de l'**entraînement** (**type d'entrainements** et/ou **description**)
+- L'**athlète**  peut sélectionner une **date spécifique** pour voir les **détails de l'entraînement**
 
 ### 4. <ins>Gestion des entraînement (pour le Coach)</ins>
 
-- Le **Coach** accède à la page permettant de gérer les **Entraînements**
-- Le **Coach** accède à une vue lui présentant des listes d'**exercices**, **bloc d'exercices** et **entrainements** sous forme d'onglets.
+- Le **coach** accède à la page permettant de gérer les **entraînements**
+- Le **coach** accède à une vue lui présentant des listes d'**exercices**, **bloc d'exercices** et **entrainements** sous forme d'onglets.
 - Pour chaque onglet il sera possible de sélectionner un élément de la liste pour le modifier ou le supprimer.
 - Pour chaque onglet il sera possible de créer un élément.
-- Le **Coach** choisi s'il souhaite créer un **exercice**, un **bloc d'exercices** spécifique ou un **entrainement** complet.
+- Le **coach** choisi s'il souhaite créer un **exercice**, un **bloc d'exercices** spécifique ou un **entrainement** complet.
 - Si création d'un **exercice** : 
-  - Le **Coach** saisi le nom de l'**exercice**.
-  - Le **Coach** peut ajouter une **vidéo** de démonstration du **exercice**.
-  - Le **Coach** peut ajouter une description spécifique à l'**exercice**.
-  - Le **Coach** peut ajouter le nom anglais de l'**exercice** s'il y a lieu d'être.
-  - Le **Coach** valide la création de l'**exercice**. 
+  - Il saisi le nom de l'**exercice**.
+  - Il peut ajouter une **vidéo** de démonstration du **exercice**.
+  - Il peut ajouter une description spécifique à l'**exercice**.
+  - Il peut ajouter le nom anglais de l'**exercice** s'il y a lieu d'être.
+  - Il valide la création de l'**exercice**. 
 - Si création d'un **bloc d'exercices** : 
-  - Le Coach choisi le type de **bloc d'exercices** à réaliser parmi une liste de type de blocs possibles (ex: Renforcement, Arraché, Epaulé-jetté, AMRAP, TABATA, etc.).
-  - Le Coach peut choisir d'ajouter une description pour la réalisation d'un **bloc d'exercices**. (ex: commentaire, point d'attention)
-  - Le Coach choisi au minimum deux **exercices** parmi la liste des **exercices** existants dans la bibliothèque d'**exercice**.
-  - Le Coach choisi l'ordre d'exécution des **exercices**.
-  - Le Coach peut choisir d'a
-- Le Coach sélectionne une date pour l'Entraînement
-- Le Coach ajoute des Éléments d'Entraînement :
+  - Il choisi le type de **bloc d'exercices** à réaliser parmi une liste de type de blocs possibles (ex: Renforcement, Arraché, Epaulé-jetté, AMRAP, TABATA, etc.).
+  - Il peut choisir d'ajouter une description pour la réalisation d'un **bloc d'exercices**. (ex: commentaire, point d'attention)
+  - Il choisi au minimum deux **exercices** parmi la liste des **exercices** existants dans la bibliothèque d'**exercice**.
+  - Il choisi l'ordre d'exécution des **exercices**.
+  - Il peut choisir d'a
+- Le **coach** sélectionne une date pour l'Entraînement
+- Le **coach** ajoute des Éléments d'Entraînement :
   - Il peut choisir des Exercices individuels de la Bibliothèque d'Exercices
   - Il peut sélectionner ou créer des Complexes
 - Pour chaque Élément d'Entraînement, le Coach spécifie :
