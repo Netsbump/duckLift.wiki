@@ -22,7 +22,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## Flux d'interaction
 
-1. Accéder à son entraînement personnalisé
+1. **Accéder à son entraînement personnalisé**
 
 - L'Athlète ouvre l'application et accède à la section "Entraînements"
 - L'Athlète sélectionne une date spécifique
@@ -34,7 +34,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Le système calcule les charges en pourcentage basées sur les Maxima actuels de l'Athlète
 - Le système affiche l'Entraînement complet avec tous les détails (répétitions, charges, temps de repos, etc.)
 
-2. Gestion des maxima
+2. **Gestion des maxima**
 
 - L'Athlète accède à la section "Mes Maxima"
 - Le système affiche la liste des Mouvements pour lesquels l'Athlète a des Maxima enregistrés
@@ -43,7 +43,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Le système enregistre le nouveau Maximum avec la date actuelle
 - Le système met à jour l'historique des Maxima pour ce Mouvement
 
-3. Visualisation du calendrier de la programmation globale
+3. **Visualisation du calendrier de la programmation globale**
 
 - L'Athlète accède à la section "Programmation"
 - Le système récupère la Programmation actuelle de l'Athlète
@@ -52,7 +52,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Pour chaque jour, le système affiche un résumé de l'Entraînement (catégories principales travaillées)
 - L'Athlète peut sélectionner un jour spécifique pour voir les détails de l'Entraînement
 
-4. Création d'un entraînement (pour le Coach)
+4. **Création d'un entraînement (pour le Coach)**
 
 - Le Coach accède à la section "Créer un Entraînement"
 - Le Coach sélectionne une date pour l'Entraînement
@@ -68,7 +68,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Le Coach assigne l'Entraînement à un ou plusieurs Athlètes
 - Le système enregistre l'Entraînement dans la Programmation des Athlètes sélectionnés
 
-5. Création d'un Complexe (pour le Coach)
+5. **Création d'un Complexe (pour le Coach)**
 - Le Coach accède à la section "Créer un Complexe"
 - Le Coach donne un nom au nouveau Complexe
 - Le Coach sélectionne une série d'Exercices de la Bibliothèque d'Exercices
