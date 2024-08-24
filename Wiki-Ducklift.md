@@ -24,15 +24,12 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ### 1. <ins>Accéder à son entraînement personnalisé</ins>
 
-- L'**Athlète** ouvre l'application et accède à la section **Entraînements**
-- L'**Athlète** sélectionne une date spécifique
-- Le système récupère l'Entraînement correspondant à la date choisie
-- Le système charge les Éléments d'Entraînement (Exercices individuels et Complexes)
-- Pour chaque Élément d'Entraînement :
-  - Si c'est un Exercice, le système récupère le Mouvement et la Catégorie associés
-  - Si c'est un Complexe, le système récupère la série d'Exercices qui le compose
-- Le système calcule les charges en pourcentage basées sur les Maxima actuels de l'Athlète
-- Le système affiche l'Entraînement complet avec tous les détails (répétitions, charges, temps de repos, etc.)
+- L'**athlète** ouvre l'application et accède à la section des **entraînements**
+- Le système affiche une liste **d'entrainements** disponibles pour l'athlète classés par **date**.
+- L'**athlète** sélectionne un **entrainement**
+- Le système récupère **l'entraînement** correspondant à la **date choisie**
+- Le système charge le détail des éléments de **l'entraînement** (**répétitions**, **charges**, **temps de repos**, etc.)
+- Le système affiche pour chaque *exercice** ou **bloc d'exercices** les charges en kilos que l'**athlète** doit utiliser basées sur le **pourcentage** du **Maxima** souhaité par le **coach**
 
 ### 2. <ins>Gestion des maxima</ins>
 
