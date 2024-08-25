@@ -20,7 +20,26 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 ***
 
-# 2. Conception Technique
+# 2. Planification et Roadmap
+
+- [X] Définition de la cible et des besoins
+- [X] Définition des objectifs globaux des acteurs via diagramme UML
+- [ ] Identification des interactions entre les différents cas d'usages
+- [ ] Définition d'un glossaire des domaines du système
+- [ ] Conception et modélisation de la base de donnée via diagramme de classe UML
+- [X] Schéma d'architecture de l'application simplifié
+- [ ] Wireframes
+- [X] Creation des repos GitHub
+- [ ] Dev Front Web App 
+- [ ] Dev Back Api et BDD
+- [ ] Dev Front Mobile App 
+- [ ] Déploiement
+
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+***
+
+# 3. Conception Technique
 
 ## Diagramme des cas d'usages
 <br/>
@@ -252,25 +271,6 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
   - Communication en direct entre les membres.
 - **Choix de la Langue**
   - Personnalisation linguistique de l'application.
-
-<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
-
-***
-
-# 3. Planification et Roadmap
-
-- [X] Définition de la cible et des besoins
-- [X] Définition des objectifs globaux des acteurs via diagramme UML
-- [ ] Identification des interactions entre les différents cas d'usages
-- [ ] Définition d'un glossaire des domaines du système
-- [ ] Conception et modélisation de la base de donnée via diagramme de classe UML
-- [X] Schéma d'architecture de l'application simplifié
-- [ ] Wireframes
-- [X] Creation des repos GitHub
-- [ ] Dev Front Web App 
-- [ ] Dev Back Api et BDD
-- [ ] Dev Front Mobile App 
-- [ ] Déploiement
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
