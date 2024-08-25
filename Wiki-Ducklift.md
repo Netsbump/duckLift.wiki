@@ -14,7 +14,7 @@ La Web App doit être full responsive et intégrer les normes d'accessibilité. 
 L'application mobile doit être distribué sur les plateformes iOS et Android. On aura donc essentiellement un rendu mobile, mais il faudra aussi garder en tête qu'un affiche sur tablette est possible.
 
 ## Public Cible 
-Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le Coach de ce club.
+Le public cible sont les membres de mon club d'haltérophilie, les athlètes et le coach de ce club.
 
 ## Diagramme des cas d'usages
 <br/>
