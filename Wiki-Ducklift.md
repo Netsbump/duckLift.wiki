@@ -26,6 +26,8 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 <br/>
 <img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/UseCases_Ducklift.png" alt="uml_use_cases">
 
+<br/>
+
 ## Flux d'interaction
 
 ### 1. <ins>Accéder à son entraînement personnalisé (Athlète)</ins>
@@ -127,6 +129,8 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 ### 7. <ins>Gestion des athlètes (Coach)</ins>
 
+<br/>
+
 ## User Stories (A suppr) et remplacer par un glossaire du Domaine 
 
 ### <ins>Authentification</ins>
@@ -165,11 +169,13 @@ En tant qu'athlète, je veux que la programmation s'adapte automatiquement à ma
 
 En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque mouvement technique de l'haltérophilie, afin que le calculateur de charge puisse ajuster automatiquement les poids en fonction de ma programmation.
 
+<br/>
+
 ## Conception préliminaire de la base de données et des modèles de données
 
 //Todo Schéma UML 
 
-***
+<br/>
 
 ## Architecture du Système (temporaire)
 
@@ -189,6 +195,8 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
          | RESTful API              | SQL Queries               |
          |------------------------->|-------------------------->|
 ```
+
+<br/>
 
 ## Fonctionnalités Principales
 
@@ -228,6 +236,8 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 - **Annonces de Nouvelles Programmations d'Entraînement**
   - Alertes pour les nouveaux programmes disponibles (notifications dans l'app ou par email).
 
+<br/>
+
 ## Fonctionnalités futures
 
 - **Création d'Événements** 
@@ -258,146 +268,6 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 - [ ] Dev Back Api et BDD
 - [ ] Dev Front Mobile App 
 - [ ] Déploiement
-
-<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
-
-***
-
-# 3. Conception Technique
-
-## User Stories 
-
-### <ins>Authentification</ins>
-
-En tant qu'athlète ou coach, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder aux informations d'entraînement et à mes progrès personnels. La création d'un compte nécessite la saisie du code du club d'haltérophilie.
-
-### <ins>Visualisation de la Programmation d'Entraînement</ins>
-
-En tant qu'athlète, je veux voir la programmation d'entraînement du jour publiée par le coach, afin que je sache quel entraînement effectuer à chaque session.
-
-### <ins>Page Profil des Athlètes</ins>
-
-En tant qu'athlète, je veux pouvoir visualiser et mettre à jour mon profil (poids, taille, âge, catégorie), afin de suivre mes progrès et m'assurer que la programmation est adaptée à mes besoins.
-
-### <ins>Journal d'Entraînement et Planification pour le Coach</ins>
-
-En tant que coach, je veux pouvoir enregistrer et planifier les exercices, poids et répétitions pour mes athlètes, afin de gérer efficacement leur progression.
-
-### <ins>Page de Messages et Annonces du Coach</ins>
-
-En tant qu'athlète, je veux recevoir des annonces et messages importants du coach, afin de rester informé des mises à jour et des conseils.
-
-### <ins>Tableau de Bord du Coach</ins>
-
-En tant que coach, je veux avoir un tableau de bord pour accéder aux bibliothèques d'entraînements et aux fiches des athlètes, afin de gérer plus efficacement l'entraînement de mon équipe. Je veux pouvoir les attribuer à un ou plusieurs athlètes et définir la date de l'entrainement. 
-
-### <ins>Notifications et Annonces</ins>
-
-En tant qu'athlète, je veux recevoir des notifications pour les mises à jour importantes, les messages et les nouvelles programmations, afin de ne rien manquer d'important.
-
-### <ins>Programmation Personnalisée</ins>
-
-En tant qu'athlète, je veux que la programmation s'adapte automatiquement à ma fiche (pour les poids), pour que je puisse optimiser mon entraînement en fonction de mes capacités actuelles.
-
-### <ins>Page de Saisie et Visualisation des Max</ins>
-
-En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque mouvement technique de l'haltérophilie, afin que le calculateur de charge puisse ajuster automatiquement les poids en fonction de ma programmation.
-
-***
-
-## Architecture du Système (à revoir)
-
-```markdown
-+-------------------+       +-------------------+       +-------------------+
-|                   |       |                   |       |                   |
-|    Frontend       |       |     Backend       |       |  Base de Données  |
-|                   |       |                   |       |                   |
-|  - React (SPA)    |       |  - Nest.js (API)  |       |  - PostgreSQL     |
-|  - Expo   
-|  - React Native   |       |                   |       |                   |
-|                   |       |                   |       |                   |
-+-------------------+       +-------------------+       +-------------------+
-         |                          |                           |
-         | HTTP/HTTPS               | TCP/IP                    |
-         | RESTful API              | SQL Queries               |
-         |------------------------->|-------------------------->|
-```
-
-***
-
-# Modélisation des Données
-
-## Conception préliminaire de la base de données et des modèles de données
-
-### Users
-- `user_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `email`: VARCHAR
-- `password_hash`: VARCHAR
-- `role`: ENUM('athlete', 'coach')
-- `created_at`: TIMESTAMP
-- `last_login`: TIMESTAMP
-
-### Profiles
-- `profile_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `user_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
-- `full_name`: VARCHAR
-- `birth_date`: DATE
-- `weight`: DECIMAL
-- `height`: DECIMAL
-- `category`: VARCHAR
-
-### Workouts
-- `workout_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `coach_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
-- `title`: VARCHAR
-- `description`: TEXT
-- `date_published`: DATE
-
-### Exercises
-- `exercise_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `workout_id`: INT, FOREIGN KEY REFERENCES Workouts(workout_id)
-- `name`: VARCHAR
-- `sets`: INT
-- `reps`: INT
-- `weight`: DECIMAL
-
-### PerformanceRecords
-- `record_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `user_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
-- `exercise_id`: INT, FOREIGN KEY REFERENCES Exercises(exercise_id)
-- `achieved_reps`: INT
-- `achieved_weight`: DECIMAL
-- `date`: DATE
-
-### Announcements
-- `announcement_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `coach_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
-- `message`: TEXT
-- `date_published`: TIMESTAMP
-
-### Notifications
-- `notification_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `user_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
-- `message`: TEXT
-- `is_read`: BOOLEAN
-- `date_created`: TIMESTAMP
-
-### MaxLifts 
-- `maxlift_id`: INT, PRIMARY KEY, AUTO_INCREMENT
-- `user_id`: INT, FOREIGN KEY REFERENCES Users(user_id)
-- `exercise_name`: VARCHAR
-- `max_weight`: DECIMAL
-- `date_recorded`: DATE
-
-## Relations
-
-- Un `User` peut avoir un `Profile`.
-- Un `Coach` peut publier plusieurs `Workouts`.
-- Un `Workout` contient plusieurs `Exercises`.
-- Un `User` peut avoir plusieurs `PerformanceRecords` pour différents `Exercises`.
-- Un `Coach` peut créer plusieurs `Announcements`.
-- Un `User` peut recevoir plusieurs `Notifications`.
-- Un `User` peut avoir plusieurs `MaxLifts` pour différents `Exercises`.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
