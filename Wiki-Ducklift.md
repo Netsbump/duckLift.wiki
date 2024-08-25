@@ -115,36 +115,40 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 - Le **coach** accède à la page permettant de gérer les **entraînements**
 - Le **coach** accède à une vue lui présentant des listes d'**exercices**, **bloc d'exercices** et **entrainements** sous forme d'onglets.
 - Pour chaque onglets il peut sélectionner un élément de la liste pour le modifier ou le supprimer ou créer un élément.
-- Si le **coach** crée un **exercice** : 
-  - Le système présente une interface de création d'**exercice**
-  - Il saisi le nom de l'**exercice**
-  - Il choisi le type d'**exercice** parmi une liste de type d'**exercice** possibles (ex: haltérophilie, musculation, cardio...)
-  - Il peut ajouter une description spécifique à l'**exercice**
-  - Il peut ajouter le nom anglais de l'**exercice** s'il y a lieu d'être
-  - Il peut ajouter une abréviation à ce nom d'exercice s'il le souhaite 
-  - Il peut ajouter une **vidéo** de démonstration de **exercice**
-  - Il valide la création de l'**exercice**
-  - Le système enregistre le nouvel **exercice** avec la **date actuelle** de création
-- Si le **coach** crée un **bloc d'exercices** : 
-  - Le système présente une interface de création d'un **bloc d'exercices**
-  - Il choisi le type de **bloc d'exercices** à réaliser parmi une liste de **type de blocs d'exercice** possibles (ex: Renforcement, Complex d'arraché, Complex epaulé-jetté, AMRAP, TABATA, etc.).
-  - Il choisi au minimum deux **exercices** parmi la liste des **exercices** existants dans la bibliothèque d'**exercice**.
-  - Il choisi l'ordre d'exécution des **exercices**.
-  - Il peut ajouter une description pour la réalisation du **bloc d'exercices**. (ex: commentaire, point d'attention, objectif du bloc)
-  - Il valide la création du **bloc d'exercices**
-  - Le système enregistre le nouveau **bloc d'exercices** avec la **date actuelle** de création
-- Si le **coach** crée un **entrainement** :
-  - Le système présente une interface de création d'un **entrainement**
-  - Il choisi d'ajouter un ou plusieurs **exercices** combiné ou non à un ou plusieurs **bloc d'exercices** parmi les listes des éléments de chaque déjà créé
-  - Le système propose également un raccourci vers la création d'un **exercice** ou d'un **bloc d'exercices** dans les listes des éléments proposés
-- Pour chaque élément de l'**entraînement**, le **coach** spécifie :
-  - Le nombre de répétitions
-  - Le nombre de séries
-  - Le pourcentage de charge (basé sur le **maximum** de l'**athlète** pour l'**exercice** défini)
-  - Le temps de repos (si applicable)
-  - La durée (si applicable)
-- Le **coach** peut réordonner les éléments d'**entraînement**
-- Le système enregistre l'**entraînement** dans la bibliothèque des **entrainements**
+- Si le **coach** souhaite créer des éléments d'**entraînement** : 
+  - Si le **coach** crée un **exercice** : 
+    - Le système présente une interface de création d'**exercice**
+    - Il saisi le nom de l'**exercice**
+    - Il choisi le type d'**exercice** parmi une liste de type d'**exercice** possibles (ex: haltérophilie, musculation, cardio...)
+    - Il peut ajouter une description spécifique à l'**exercice**
+    - Il peut ajouter le nom anglais de l'**exercice** s'il y a lieu d'être
+    - Il peut ajouter une abréviation à ce nom d'exercice s'il le souhaite 
+    - Il peut ajouter une **vidéo** de démonstration de **exercice**
+    - Il valide la création de l'**exercice**
+    - Le système enregistre le nouvel **exercice** avec la **date actuelle** de création
+  - Si le **coach** crée un **bloc d'exercices** : 
+    - Le système présente une interface de création d'un **bloc d'exercices**
+    - Il choisi le type de **bloc d'exercices** à réaliser parmi une liste de **type de blocs d'exercice** possibles (ex: Renforcement, Complex d'arraché, Complex epaulé-jetté, AMRAP, TABATA, etc.).
+    - Il choisi au minimum deux **exercices** parmi la liste des **exercices** existants dans la bibliothèque d'**exercice**.
+    - Il choisi l'ordre d'exécution des **exercices**.
+    - Il peut ajouter une description pour la réalisation du **bloc d'exercices**. (ex: commentaire, point d'attention, objectif du bloc)
+    - Il valide la création du **bloc d'exercices**
+    - Le système enregistre le nouveau **bloc d'exercices** avec la **date actuelle** de création
+  - Si le **coach** crée un **entrainement** :
+    - Le système présente une interface de création d'un **entrainement**
+    - Il choisi d'ajouter un ou plusieurs **exercices** combiné ou non à un ou plusieurs **bloc d'exercices** parmi les listes des éléments de chaque déjà créé
+    - Le système propose également un raccourci vers la création d'un **exercice** ou d'un **bloc d'exercices** dans les listes des éléments proposés
+    - Pour chaque élément de l'**entraînement**, le **coach** saisie :
+      - Le nombre de répétitions
+      - Le nombre de séries
+      - Le pourcentage de charge (basé sur le **maximum** de l'**athlète** pour l'**exercice** défini)
+      - Le temps de repos (si applicable)
+      - La durée (si applicable)
+    - Le **coach** peut réordonner les éléments d'**entraînement**
+    - Le système enregistre l'**entraînement** dans la bibliothèque des **entrainements**
+- Si le **coach souhaite **planifier** des **entraînements** : 
+  - 
+
 
 ### 7. <ins>Gestion des athlètes (Coach)</ins>
 
