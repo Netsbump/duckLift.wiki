@@ -259,9 +259,12 @@ En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque
 
 # 3. Planification et Roadmap
 
-- [X] Création de user stories 
-- [ ] Schéma de conception de l'architecture de l'application simplifié
-- [ ] Modélisation des données
+- [X] Définition de la cible et des besoins
+- [X] Définition des objectifs globaux des acteurs via diagramme UML
+- [ ] Identification des interactions entre les différents cas d'usages
+- [ ] Définition d'un glossaire des domaines du système
+- [ ] Conception et modélisation de la base de donnée via diagramme de classe UML
+- [X] Schéma d'architecture de l'application simplifié
 - [ ] Wireframes
 - [X] Creation des repos GitHub
 - [ ] Dev Front Web App 
