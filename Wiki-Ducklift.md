@@ -16,6 +16,12 @@ L'application mobile doit être distribué sur les plateformes iOS et Android. O
 ## Public Cible 
 Le public cible sont les membres de mon club d'haltérophilie, les athlètes et le coach de ce club.
 
+<p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
+
+***
+
+# 2. Conception Technique
+
 ## Diagramme des cas d'usages
 <br/>
 <img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/UseCases_Ducklift.png" alt="uml_use_cases">
@@ -121,6 +127,68 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 ### 7. <ins>Gestion des athlètes (Coach)</ins>
 
+## User Stories (A suppr) et remplacer par un glossaire du Domaine 
+
+### <ins>Authentification</ins>
+
+En tant qu'athlète ou coach, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder aux informations d'entraînement et à mes progrès personnels. La création d'un compte nécessite la saisie du code du club d'haltérophilie.
+
+### <ins>Visualisation de la Programmation d'Entraînement</ins>
+
+En tant qu'athlète, je veux voir la programmation d'entraînement du jour publiée par le coach, afin que je sache quel entraînement effectuer à chaque session.
+
+### <ins>Page Profil des Athlètes</ins>
+
+En tant qu'athlète, je veux pouvoir visualiser et mettre à jour mon profil (poids, taille, âge, catégorie), afin de suivre mes progrès et m'assurer que la programmation est adaptée à mes besoins.
+
+### <ins>Journal d'Entraînement et Planification pour le Coach</ins>
+
+En tant que coach, je veux pouvoir enregistrer et planifier les exercices, poids et répétitions pour mes athlètes, afin de gérer efficacement leur progression.
+
+### <ins>Page de Messages et Annonces du Coach</ins>
+
+En tant qu'athlète, je veux recevoir des annonces et messages importants du coach, afin de rester informé des mises à jour et des conseils.
+
+### <ins>Tableau de Bord du Coach</ins>
+
+En tant que coach, je veux avoir un tableau de bord pour accéder aux bibliothèques d'entraînements et aux fiches des athlètes, afin de gérer plus efficacement l'entraînement de mon équipe. Je veux pouvoir les attribuer à un ou plusieurs athlètes et définir la date de l'entrainement. 
+
+### <ins>Notifications et Annonces</ins>
+
+En tant qu'athlète, je veux recevoir des notifications pour les mises à jour importantes, les messages et les nouvelles programmations, afin de ne rien manquer d'important.
+
+### <ins>Programmation Personnalisée</ins>
+
+En tant qu'athlète, je veux que la programmation s'adapte automatiquement à ma fiche (pour les poids), pour que je puisse optimiser mon entraînement en fonction de mes capacités actuelles.
+
+### <ins>Page de Saisie et Visualisation des Max</ins>
+
+En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque mouvement technique de l'haltérophilie, afin que le calculateur de charge puisse ajuster automatiquement les poids en fonction de ma programmation.
+
+## Conception préliminaire de la base de données et des modèles de données
+
+//Todo Schéma UML 
+
+***
+
+## Architecture du Système (temporaire)
+
+```markdown
++-------------------+       +-------------------+       +-------------------+
+|                   |       |                   |       |                   |
+|    Frontend       |       |     Backend       |       |  Base de Données  |
+|                   |       |                   |       |                   |
+|  React (Web App)  |       |  - Nest.js (API)  |       |  - PostgreSQL     |
+|                   |       |                   |       |                   |
+|  React Native     |       |                   |       |                   |
+|   (Mobile App)    |       |                   |       |                   |
+|                   |       |                   |       |                   |
++-------------------+       +-------------------+       +-------------------+
+         |                          |                           |
+         | HTTP/HTTPS               | TCP/IP                    |
+         | RESTful API              | SQL Queries               |
+         |------------------------->|-------------------------->|
+```
 
 ## Fonctionnalités Principales
 
@@ -179,7 +247,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 ***
 
-# 2. Planification et Roadmap
+# 3. Planification et Roadmap
 
 - [X] Création de user stories 
 - [ ] Schéma de conception de l'architecture de l'application simplifié
