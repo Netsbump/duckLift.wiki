@@ -182,7 +182,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 - Utilisateur avec des privilèges étendus qui crée et gère les entraînements des athlètes.
 - Peut créer et gérer une bibliothèque d'exercices, de blocs d'exercices et d'entraînements.
 - A la capacité de planifier les entraînements des athlètes.
-- Dispose d'un tableau de bord pour gérer les profils des athlètes et visualiser leurs informations détaillées.
+- Dispose d'un tableau de bord pour gérer les profils des athlètes et visualiser leurs informations détaillées. (peut filtrer les athlètes par poids, maxima, catégories, sexe)
 - Peut publier des communications sur la vie du club.
 
 ### Entraînements
@@ -191,13 +191,13 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 - Séance d'exercices spécifique assignée à un ou plusieurs athlètes pour une date donnée.
 - Composé d'une série d'exercices ou de blocs d'exercices avec des paramètres spécifiques (séries, répétitions, charges, temps de repos).
-- S'adapte automatiquement au profil de l'athlète pour les poids en fonction des maxima de celui ci.
+- S'adapte automatiquement au profil de l'athlète pour afficher les poids en fonction des maxima de celui ci.
 
 <ins>Programmation</ins>
 
 - Plan d'entraînements sur une période définie pour un ou plusieurs athlètes.
 - Créée par un coach et adaptée aux objectifs et au niveau d'un ou plusieurs athlètes.
-- Visualisable sous forme de calendrier par les athlètes.
+- Visualisable sous forme de calendrier jour/mois/semaine.
 
 <ins>Exercice</ins>
 
@@ -207,7 +207,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 <ins>Bloc d'exercices</ins>
 
-- Ensemble d'exercices regroupés pour former une unité d'entraînement cohérente.
+- Ensemble d'exercices ordonnée regroupés pour former une unité d'entraînement cohérente.
 - Possède un type spécifique (ex: Renforcement, Complex d'arraché, AMRAP, TABATA, etc.).
 - Contient au minimum deux exercices avec un ordre d'exécution défini.
 
@@ -229,12 +229,13 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 - Communication textuelle publiée par un coach à l'attention des membres du club.
 - Peut contenir des informations sur les compétitions à venir ou d'autres informations importantes.
+- Comporte une fonctionnalité de suivi des lectures "vu par".
 
 <ins>Notification</ins>
 
 - Alerte envoyée à l'athlète pour l'informer des actualités du club non consultées.
 - Peut être associée à un e-mail si l'athlète a activé cette option dans ses préférences.
-- Inclut les mises à jour importantes, les messages et les nouvelles programmations.
+- Inclut les mises à jour importantes, les messages et les nouvelles publication d'entrainements disponibles.
 
 ### Profil
 
@@ -242,6 +243,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 - Ensemble d'informations personnelles d'un athlète.
 - Inclut des données comme le nom, prénom, date de naissance, club affilié, pays, avatar, niveau, catégorie de sexe et de poids pour la compétition, mesures physiques, et nom du coach associé.
+- Inclut des graphiques et visualisations pour suivre les progrès (fonctionnalité future).
 
 <ins>Profil coach</ins>
 
@@ -268,6 +270,19 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 - Processus permettant aux athlètes et aux coachs de créer un compte et de se connecter à l'application.
 - Nécessite la saisie du code du club d'haltérophilie lors de la création du compte.
+
+<ins>Gestion du compte</ins>
+
+- Permet le téléchargement des données personnelles.
+- Offre la possibilité de supprimer le compte.
+- Permet le changement de mot de passe.
+
+<ins>Fonctionnalités futures</ins>
+
+- Mode hors ligne pour accéder aux fonctionnalités sans connexion internet.
+- Choix entre mode clair et sombre pour l'interface utilisateur.
+- Chat intégré du club pour la communication en direct entre les membres.
+- Choix de la langue pour la personnalisation linguistique de l'application.
 
 <br/>
 
