@@ -156,6 +156,11 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 ### 7. <ins>Gestion des athlètes (Coach)</ins>
 
+- Le **coach** accède à la page permettant de gérer les **athlètes**
+- Le système présente sa liste d'**athlètes** sous forme de grid ou cards avec le **nom**, **prénom**, **pays**, **catégorie**, **poids de l'athlète**, **année de naissance**, niveau de l'**athlète** et son **maximum** sur les deux mouvements de l'haltérophilie
+- La liste d'**athlètes** peut être filtré par recherche (**nom, prénom**), par **catégorie de poids** (compétition), par **catégorie de sexe** (compétition) ou par **niveau** des **athlètes** (rookie, national, regional)
+- Le **coach** peut accéder au **détail** de la fiche d'un **athlète** en cliquant dessus afin de visualiser des informations supplémentaire ou d'effectuer des modification sur celle ci (niveau par exemple)
+
 <br/>
 
 ## User Stories (A suppr) et remplacer par un glossaire du Domaine 
