@@ -22,7 +22,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 
 ## Flux d'interaction
 
-### 1. <ins>Accéder à son entraînement personnalisé</ins>
+### 1. <ins>Accéder à son entraînement personnalisé (Athlète)</ins>
 
 - L'**athlète** ouvre l'application et accède à la section des **entraînements**
 - Le système affiche une liste **d'entrainements** disponibles pour l'athlète classés par **date**.
@@ -31,7 +31,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Le système charge le détail des éléments de **l'entraînement** (**répétitions**, **charges**, **temps de repos**, etc.)
 - Le système affiche pour chaque **exercice** ou **bloc d'exercices** les charges en kilos que l'**athlète** doit utiliser basées sur le **pourcentage** du **maximum** souhaité par le **coach**
 
-### 2. <ins>Gestion des maximums</ins>
+### 2. <ins>Gestion des maximums (Athlète)</ins>
 
 - L'**athlète** accède à la section des **maximums**
 - Le système affiche la liste des **exercices** pour lesquels l'**athlète** a des **maximums** enregistrés
@@ -46,7 +46,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
   - L'**athlète** sélectionne l'**exercice** et saisie le **maximum** en kilos
   - Le système enregistre le nouveau **maximums** pour l'**exercice** avec la **date actuelle**
 
-### 3. <ins>Visualisation du calendrier de la programmation globale</ins>
+### 3. <ins>Visualisation du calendrier de la programmation globale (Athlète)</ins>
 
 - L'**athlète** accède à la section **programmation**
 - Le système récupère la **programmation** actuelle de l'**athlète**
@@ -55,7 +55,29 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Pour chaque jour, le système affiche un résumé de l'**entraînement** (**type d'entrainements** et/ou **description**)
 - L'**athlète**  peut sélectionner une **date spécifique** pour voir les **détails de l'entraînement**
 
-### 4. <ins>Gestion des entraînement (pour le Coach)</ins>
+### 4. <ins>Gestion du profil (Athlète et Coach)</ins>
+
+- L'**utilisateur** (**athlète** ou **coach**) se connecte à l'application
+- L'**utilisateur** accède à la section de la gestion du **profil**
+- Le système affiche les informations actuelles du **profil** :
+  - Informations de base (nom, prénom, date de naissance)
+  - Club affilié
+  - Pays
+  - Avatar (image)
+- Si l'utilisateur est un **athlète**, le système affiche également :
+  - **Niveau de l'athlète** (niveau : régional, national, rookie)
+  - **Catégorie de sexe** pour la compétition
+  - **Catégorie de poids** pour la compétition
+  - **Mesures physiques** (poids, taille, etc.)
+  - Nom du **coach** associé
+- L'utilisateur peut modifier ses informations personnelles
+- Si l'utilisateur est un **coach**, il peut :
+  - Voir la liste de ses **athlètes** associés
+  - Ajouter ou retirer des **athlètes** de sa liste
+
+### 5. <ins>Communication vie du club (Athlète et Coach)</ins>
+
+### 6. <ins>Gestion des entraînement (Coach)</ins>
 
 - Le **coach** accède à la page permettant de gérer les **entraînements**
 - Le **coach** accède à une vue lui présentant des listes d'**exercices**, **bloc d'exercices** et **entrainements** sous forme d'onglets.
@@ -91,27 +113,7 @@ Le public cible sont les membres de mon club d'haltérophilie (Athlètes) et le 
 - Le **coach** peut réordonner les éléments d'**entraînement**
 - Le système enregistre l'**entraînement** dans la bibliothèque des **entrainements**
 
-### 5. <ins>Gestion des profils</ins>
 
-- L'utilisateur (Athlète ou Coach) se connecte à l'application
-- L'utilisateur accède à la section "Mon Profil"
-- Le système affiche les informations actuelles du profil :
-  - Informations de base (nom, prénom, date de naissance)
-  - Rôle (Athlète ou Coach)
-  - Club affilié
-  - Pays
-  - Avatar (image)
-  - Dernière connexion
-- Si l'utilisateur est un Athlète, le système affiche également :
-  - Statut de compétiteur (niveau : régional, national, rookie)
-  - Catégorie de sexe pour la compétition
-  - Catégorie de poids pour la compétition
-  - Mesures physiques (poids, taille)
-  - Coach associé
-- L'utilisateur peut modifier ses informations personnelles
-- Si l'utilisateur est un Coach, il peut :
-  - Voir la liste de ses Athlètes associés
-  - Ajouter ou retirer des Athlètes de sa liste
 
 ## Fonctionnalités Principales
 
