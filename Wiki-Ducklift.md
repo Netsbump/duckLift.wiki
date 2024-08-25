@@ -77,6 +77,12 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 ### 5. <ins>Communication vie du club (Athlète et Coach)</ins>
 
+- Si l'utilisateur est un **athlète* : 
+  - Le système affiche les évènements du club non consulté sous forme de notification
+  - Le système peut envoyer un email à l'**athlète** si celui à souhaité avoir accès à cette fonctionnalité dans ses **préférences utilisateurs**
+- Si l'utilisateur est un **coach** : 
+  - Il peut publier des **messages** à l'attention des **membres** du club sur l'actualité du club (compétitions à venir, information importantes)
+
 ### 6. <ins>Gestion des entraînement (Coach)</ins>
 
 - Le **coach** accède à la page permettant de gérer les **entraînements**
@@ -113,6 +119,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 - Le **coach** peut réordonner les éléments d'**entraînement**
 - Le système enregistre l'**entraînement** dans la bibliothèque des **entrainements**
 
+### 7. <ins>Gestion des athlètes (Coach)</ins>
 
 
 ## Fonctionnalités Principales
