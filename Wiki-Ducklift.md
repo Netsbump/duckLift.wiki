@@ -24,14 +24,14 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 - [X] Définition de la cible et des besoins
 - [X] Définition des objectifs globaux des acteurs via diagramme UML
-- [ ] Identification des interactions entre les différents cas d'usages
+- [X] Identification des interactions entre les différents cas d'usages
 - [ ] Définition d'un glossaire des domaines du système
 - [ ] Conception et modélisation de la base de donnée via diagramme de classe UML
 - [X] Schéma d'architecture de l'application simplifié
 - [ ] Wireframes
 - [X] Creation des repos GitHub
-- [ ] Dev Front Web App 
-- [ ] Dev Back Api et BDD
+- [ ] Dev Front Web App (en cours)
+- [ ] Dev Back Api et BDD 
 - [ ] Dev Front Mobile App 
 - [ ] Déploiement
 
@@ -174,29 +174,30 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 - Peut visualiser sa programmation d'entraînement et accéder à ses entraînements personnalisés.
 - A la capacité de mettre à jour ses maxima pour chaque exercice.
 - Peut visualiser le calendrier de sa programmation globale.
-- Reçoit des communications sur la vie du club.
+- Peut mettre à jour son profil (poids, taille, âge, catégorie, blessures).
+- Reçoit des communications sur la vie du club (mises à jour importantes, les messages et les nouvelles programmations).
 
 <ins>Coach</ins>
 
 - Utilisateur avec des privilèges étendus qui crée et gère les entraînements des athlètes.
 - Peut créer et gérer une bibliothèque d'exercices, de blocs d'exercices et d'entraînements.
 - A la capacité de planifier les entraînements des athlètes.
-- Peut gérer les profils des athlètes et visualiser leurs informations détaillées.
+- Dispose d'un tableau de bord pour gérer les profils des athlètes et visualiser leurs informations détaillées.
 - Peut publier des communications sur la vie du club.
 
 ### Entraînements
 
 <ins>Entraînement</ins>
 
-- Séance d'exercices spécifique assignée à un athlète pour une date donnée.
+- Séance d'exercices spécifique assignée à un ou plusieurs athlètes pour une date donnée.
 - Composé d'une série d'exercices ou de blocs d'exercices avec des paramètres spécifiques (séries, répétitions, charges, temps de repos).
-- Personnalisé en fonction des maxima de l'athlète.
+- S'adapte automatiquement au profil de l'athlète pour les poids en fonction des maxima de celui ci.
 
 <ins>Programmation</ins>
 
-- Plan d'entraînements sur une période définie pour un athlète.
-- Créée par un coach et adaptée aux objectifs et au niveau de l'athlète.
-- Visualisable sous forme de calendrier par l'athlète.
+- Plan d'entraînements sur une période définie pour un ou plusieurs athlètes.
+- Créée par un coach et adaptée aux objectifs et au niveau d'un ou plusieurs athlètes.
+- Visualisable sous forme de calendrier par les athlètes.
 
 <ins>Exercice</ins>
 
@@ -220,6 +221,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 - Performance maximale d'un athlète pour un exercice spécifique.
 - Utilisé pour calculer les charges dans les entraînements personnalisés.
 - Peut être mis à jour par l'athlète, avec un historique des valeurs précédentes.
+- Spécifique à chaque mouvement technique de l'haltérophilie.
 
 ### Communication
 
@@ -232,6 +234,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 - Alerte envoyée à l'athlète pour l'informer des actualités du club non consultées.
 - Peut être associée à un e-mail si l'athlète a activé cette option dans ses préférences.
+- Inclut les mises à jour importantes, les messages et les nouvelles programmations.
 
 ### Profil
 
@@ -255,50 +258,16 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 <ins>Gestion des entraînements</ins>
 
 - Ensemble de fonctionnalités permettant au coach de créer, modifier et organiser les exercices, blocs d'exercices et entraînements dans la bibliothèque d'entraînement.
+- Inclut la planification et l'attribution des entraînements aux athlètes.
 
 <ins>Gestion des athlètes</ins>
 
 - Fonctionnalités permettant au coach de visualiser, filtrer et gérer les profils de ses athlètes.
 
-<br/>
+<ins>Authentification</ins>
 
-## User Stories (A suppr) ?
-
-### <ins>Authentification</ins>
-
-En tant qu'athlète ou coach, je veux pouvoir créer un compte et me connecter facilement, afin de pouvoir accéder aux informations d'entraînement et à mes progrès personnels. La création d'un compte nécessite la saisie du code du club d'haltérophilie.
-
-### <ins>Visualisation de la Programmation d'Entraînement</ins>
-
-En tant qu'athlète, je veux voir la programmation d'entraînement du jour publiée par le coach, afin que je sache quel entraînement effectuer à chaque session.
-
-### <ins>Page Profil des Athlètes</ins>
-
-En tant qu'athlète, je veux pouvoir visualiser et mettre à jour mon profil (poids, taille, âge, catégorie), afin de suivre mes progrès et m'assurer que la programmation est adaptée à mes besoins.
-
-### <ins>Journal d'Entraînement et Planification pour le Coach</ins>
-
-En tant que coach, je veux pouvoir enregistrer et planifier les exercices, poids et répétitions pour mes athlètes, afin de gérer efficacement leur progression.
-
-### <ins>Page de Messages et Annonces du Coach</ins>
-
-En tant qu'athlète, je veux recevoir des annonces et messages importants du coach, afin de rester informé des mises à jour et des conseils.
-
-### <ins>Tableau de Bord du Coach</ins>
-
-En tant que coach, je veux avoir un tableau de bord pour accéder aux bibliothèques d'entraînements et aux fiches des athlètes, afin de gérer plus efficacement l'entraînement de mon équipe. Je veux pouvoir les attribuer à un ou plusieurs athlètes et définir la date de l'entrainement. 
-
-### <ins>Notifications et Annonces</ins>
-
-En tant qu'athlète, je veux recevoir des notifications pour les mises à jour importantes, les messages et les nouvelles programmations, afin de ne rien manquer d'important.
-
-### <ins>Programmation Personnalisée</ins>
-
-En tant qu'athlète, je veux que la programmation s'adapte automatiquement à ma fiche (pour les poids), pour que je puisse optimiser mon entraînement en fonction de mes capacités actuelles.
-
-### <ins>Page de Saisie et Visualisation des Max</ins>
-
-En tant qu'athlète, je veux pouvoir saisir et visualiser mes maxima pour chaque mouvement technique de l'haltérophilie, afin que le calculateur de charge puisse ajuster automatiquement les poids en fonction de ma programmation.
+- Processus permettant aux athlètes et aux coachs de créer un compte et de se connecter à l'application.
+- Nécessite la saisie du code du club d'haltérophilie lors de la création du compte.
 
 <br/>
 
