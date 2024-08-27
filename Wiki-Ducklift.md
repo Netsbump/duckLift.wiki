@@ -179,7 +179,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 <ins>Coach</ins>
 
-- Utilisateur avec des privilèges étendus qui crée et gère les entraînements des athlètes.
+- Membre utilisateur avec des privilèges étendus qui crée et gère les entraînements des athlètes.
 - Peut créer et gérer une bibliothèque d'exercices, de blocs d'exercices et d'entraînements.
 - A la capacité de planifier les entraînements des athlètes.
 - Dispose d'un tableau de bord pour gérer les profils des athlètes et visualiser leurs informations détaillées. (peut filtrer les athlètes par poids, maxima, catégories, sexe)
