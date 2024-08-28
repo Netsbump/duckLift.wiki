@@ -293,7 +293,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 //Todo Schéma UML 
 
 <img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/dbdiagram-users-ducklift.pdf" alt="uml_bdd_diagram">
-
+![uml bdd diagram](https://github.com/Netsbump/duckLift/blob/main/wiki/images/dbdiagram-users-ducklift.pdf)
 ## Architecture du Système (temporaire)
 
 ```markdown
