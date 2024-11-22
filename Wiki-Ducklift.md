@@ -297,20 +297,20 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 ## Architecture du Système (temporaire)
 
 ```markdown
-+-------------------+       +-------------------+       +-------------------+
-|                   |       |                   |       |                   |
-|    Frontend       |       |     Backend       |       |  Base de Données  |
-|                   |       |                   |       |                   |
-|  React (Web App)  |       |  - Nest.js (API)  |       |  - PostgreSQL     |
-|                   |       |                   |       |                   |
-|  React Native     |       |                   |       |                   |
-|   (Mobile App)    |       |                   |       |                   |
-|                   |       |                   |       |                   |
-+-------------------+       +-------------------+       +-------------------+
-         |                          |                           |
-         | HTTP/HTTPS               | TCP/IP                    |
-         | RESTful API              | SQL Queries               |
-         |------------------------->|-------------------------->|
++-------------------+        +-------------------+       +-------------------+
+|                   |        |                   |       |                   |
+|      Client       |        |       API         |       |     Services      |
+|                   |        |                   |       |                   |
+|  React Web App    |        |  Nest.js          |       |  PostgreSQL       |
+|                   |        |                   |       |  Redis            |
+|                   |        |                   |       |  Typesense        |
+|                   |        |                   |       |                   |
++-------------------+        +-------------------+       +-------------------+
+         |                           |                          |
+         | HTTP/HTTPS                | TCP/IP                   |
+         | RESTful API               | Queries/Searches         |
+         |-------------------------->|------------------------->|
+
 ```
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
