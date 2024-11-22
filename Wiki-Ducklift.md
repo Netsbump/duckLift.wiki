@@ -335,27 +335,23 @@ Environnement de Développement : VsCode
 Fournir des détails sur les standards de codage et les meilleures pratiques adoptées. (guides de style de code, des conventions de nommage)
 
 ## Intégration des Technologies 
-- Front-End : React, React Router, React Native, TypeScript, Expo, Chakra UI, TanStack Query, React Paper (ou MUI), Storybooks, Zustand (si besoin) et Immer, Library Mouse Events, Touch Event : https://use-gesture.netlify.app/ 
-- Back-End : Nest.js.
+- Front-End : React, TypeScript, TanStack (Query + Router), ParkUI + PandaCSS
+- Back-End : NNest.js + MikroORM
 - Base de Données : PostgreSQL.
+- Recherche: Typesense
+- Cache: Redis
 - CI/CD : Docker, Docker Compose, GitHub Actions.
 - Gestion de projet : Notion
-- Qualité du Code : Eslint, Prettier, SonarQube.
+- Qualité du Code : Biome, SonarQube.
+- Monorepo: Turborepo
 
 ## Back-End : Nest.js
   - Intégration des Design Patterns : Utilisation de modèles tels que Repository, Unit of Work, Singleton, et Factory pour structurer le code de manière efficace et maintenable.
   - API et Logique Métier : Développement de l'API (RESTful) en Nest.js, implémentation de la logique métier.
 
-## Front-End App mobile : React Native
-
-  - Interface Utilisateur: Construction des vues en React Native, en utilisant des composants pour un design réactif et accessible.
-  - Intégration avec le Back-End : Connexion du front-end au back-end via l'API RESTful.
-  - Accessibilité : RGAA 
-
 ## Front-end Wep App : React 
 
   - Interface Utilisateur: Construction des vues en React, en utilisant des composants pour un design réactif et accessible.
-  - Intégration avec le Back-End : Connexion du front-end au back-end via l'API RESTful.
   - Accessibilité : RGAA 
 
 ## Sécurité
@@ -394,7 +390,7 @@ Fournir des détails sur les standards de codage et les meilleures pratiques ado
 
 ## Environnements de Staging et Production : 
 
-  - Définition : L'environnement de staging, ou de préproduction, est une réplique exacte de l'environnement de production. Il est utilisé pour tester      les codes, les mises à jour ou les nouvelles fonctionnalités dans des conditions presque identiques à celles de l'environnement de production.
+  - Définition : L'environnement de staging, ou de préproduction, est une réplique exacte de l'environnement de production. Il est utilisé pour tester, les mises à jour ou les nouvelles fonctionnalités dans des conditions presque identiques à celles de l'environnement de production.
   - Objectif : Le but principal est de valider le logiciel dans un environnement qui simule étroitement le monde réel ou la production. Cela permet de détecter et de corriger les bugs, les problèmes de performance ou tout autre problème avant que le logiciel ne soit déployé en production.
   - Tests : Les tests dans l'environnement de staging peuvent inclure des tests d'intégration, des tests de charge et de performance, et des tests d'acceptation utilisateur.
 
@@ -409,9 +405,9 @@ Fournir des détails sur les standards de codage et les meilleures pratiques ado
   - [ ] Procédures de restauration en cas de défaillance.
 
 
-Checklist : Transformez les éléments de monitoring et de backups en une checklist pour faciliter le suivi.
+Checklist : Transformer les éléments de monitoring et de backups en une checklist pour faciliter le suivi.
 
-## Version Beta: Lancez une version beta pour collecter les retours des utilisateurs.
+## Version Beta: Lancement d'une version beta pour collecter les retours des utilisateurs.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
@@ -422,7 +418,6 @@ Checklist : Transformez les éléments de monitoring et de backups en une checkl
 ## Documentation Technique : Cette section concerne la documentation technique et la formation des utilisateurs.
 
   - Documentation de l'API avec Swagger/OpenAPI.
-  - Documentation du code et des procédures opérationnelles.
   - Diagrammes d'architecture
     
 ## Ressources Externes
