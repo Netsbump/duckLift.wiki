@@ -42,6 +42,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 ## Diagramme des cas d'usages
 <br/>
+
 <img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/UseCases_Ducklift.png" alt="uml_use_cases">
 
 <br/>
@@ -310,6 +311,12 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
          |-------------------------->|------------------------->|
 
 ```
+
+<br/>
+
+<img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/UseCases_Ducklift.png" alt="app_architecture">
+
+<br/>
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
