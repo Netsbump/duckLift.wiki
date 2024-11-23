@@ -315,14 +315,9 @@ Disponibles sur le notion du projet : url
 
 # 5. Développement
 
-Environnement de Développement : VsCode
-
-## Guidelines 
-Fournir des détails sur les standards de codage et les meilleures pratiques adoptées. (guides de style de code, des conventions de nommage)
-
 ## Intégration des Technologies 
 - Front-End : React, TypeScript, TanStack (Query + Router), ParkUI + PandaCSS
-- Back-End : NNest.js + MikroORM
+- Back-End : Nest.js + MikroORM
 - Base de Données : PostgreSQL.
 - Recherche: Typesense
 - Cache: Redis
@@ -333,9 +328,9 @@ Fournir des détails sur les standards de codage et les meilleures pratiques ado
 
 ## Back-End : Nest.js
   - Intégration des Design Patterns : Utilisation de modèles tels que Repository, Unit of Work, Singleton, et Factory pour structurer le code de manière efficace et maintenable.
-  - API et Logique Métier : Développement de l'API (RESTful) en Nest.js, implémentation de la logique métier.
+  - API et Logique Métier : Développement de l'API (REST ou GraphQL) en Nest.js.
 
-## Front-end Wep App : React 
+## Front-end Wep App : React Typescript
 
   - Interface Utilisateur: Construction des vues en React, en utilisant des composants pour un design réactif et accessible.
   - Accessibilité : RGAA 
