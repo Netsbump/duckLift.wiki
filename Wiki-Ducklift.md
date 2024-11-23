@@ -295,23 +295,6 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 ## Schéma d'architecture de l'application
 
-```markdown
-+-------------------+        +-------------------+       +-------------------+
-|                   |        |                   |       |                   |
-|      Client       |        |       API         |       |     Services      |
-|                   |        |                   |       |                   |
-|  React Web App    |        |  Nest.js          |       |  PostgreSQL       |
-|                   |        |                   |       |  Redis            |
-|                   |        |                   |       |  Typesense        |
-|                   |        |                   |       |                   |
-+-------------------+        +-------------------+       +-------------------+
-         |                           |                          |
-         | HTTP/HTTPS                | TCP/IP                   |
-         | RESTful API               | Queries/Searches         |
-         |-------------------------->|------------------------->|
-
-```
-
 <br/>
 
 <img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/architecture_app_ducklift.png" alt="app_architecture">
