@@ -24,7 +24,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 - [X] Définition des objectifs globaux des acteurs via diagramme UML
 - [X] Identification des interactions entre les différents cas d'usages
 - [x] Définition d'un glossaire des domaines du système
-- [ ] Conception et modélisation de la base de donnée via diagramme de classe UML
+- [ ] Conception et modélisation de la base de donnée
 - [X] Schéma d'architecture de l'application
 - [ ] Wireframes
 - [X] Creation des repos GitHub
