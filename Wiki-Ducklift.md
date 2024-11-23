@@ -27,13 +27,13 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 - [X] Identification des interactions entre les différents cas d'usages
 - [x] Définition d'un glossaire des domaines du système
 - [ ] Conception et modélisation de la base de donnée via diagramme de classe UML
-- [X] Schéma d'architecture de l'application simplifié
+- [X] Schéma d'architecture de l'application
 - [ ] Wireframes
 - [X] Creation des repos GitHub
 - [ ] Dev Front Web App (en cours)
 - [ ] Dev Back Api et BDD 
 - [ ] Dev Front Mobile App 
-- [ ] Déploiement
+- [ ] Schéma du deploiement de l'application
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
@@ -290,11 +290,10 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 ## Conception préliminaire de la base de données et des modèles de données
 
-//Todo Schéma UML 
-
 <img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/dbdiagram-users-ducklift.pdf" alt="uml_bdd_diagram">
 ![uml bdd diagram](https://github.com/Netsbump/duckLift/blob/main/wiki/images/dbdiagram-users-ducklift.pdf)
-## Architecture du Système (temporaire)
+
+## Schéma d'architecture de l'application
 
 ```markdown
 +-------------------+        +-------------------+       +-------------------+
