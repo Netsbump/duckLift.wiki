@@ -20,7 +20,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 ***
 
-# 2. Planification et Roadmap
+# 2. Planification
 
 - [X] Définition de la cible et des besoins
 - [X] Définition des objectifs globaux des acteurs via diagramme UML
@@ -30,9 +30,8 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 - [X] Schéma d'architecture de l'application
 - [ ] Wireframes
 - [X] Creation des repos GitHub
-- [ ] Dev Front Web App (en cours)
+- [ ] Dev Client Web App (en cours)
 - [ ] Dev Back Api et BDD 
-- [ ] Dev Front Mobile App 
 - [ ] Schéma du deploiement de l'application
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
