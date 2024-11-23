@@ -314,7 +314,7 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 
 <br/>
 
-<img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/UseCases_Ducklift.png" alt="app_architecture">
+<img src="https://github.com/Netsbump/duckLift/blob/main/wiki/images/architecture_app_ducklift.png" alt="app_architecture">
 
 <br/>
 
