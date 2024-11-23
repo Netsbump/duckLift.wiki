@@ -2,16 +2,14 @@
 
 DuckLift est une application web et mobile conçue pour simplifier et améliorer la visualisation et le suivi des programmes d'haltérophilie pour les membres de mon club. Cette application permet aux athlètes de consulter facilement leurs programmes, leurs progressions et de recevoir des annonces du coach via l'application mobile. Le coach pourra paramétrer et définir les entrainements via l'application web. 
 
-Ce projet vise à enrichir ma maîtrise de certaines technologies en consolidant mes compétences existantes et en en explorant de nouvelles.
-
 # 1. Vue d'Ensemble du Projet
 
 ## Objectif du Projet
-Le projet est la réalisation d'un projet complet incluants : la conception logiciel, le design ui/ux, le front-end, le backend, la persistance des données en incluant les divers tests et respectant la sécurité des informations des utilisateurs.
+Le projet inclut : la conception logiciel, le design ui/ux, le front-end, le backend, la persistance des données, les tests et le déploiement de l'application.
 
 ## Contraintes Techniques
-La Web App doit être full responsive et intégrer les normes d'accessibilité. Elle doit être supporté sur les principaux navigateurs. 
-L'application mobile doit être distribué sur les plateformes iOS et Android. On aura donc essentiellement un rendu mobile, mais il faudra aussi garder en tête qu'un affiche sur tablette est possible.
+La Web App doit être responsive et intégrer les normes d'accessibilité. Elle doit être supporté sur les principaux navigateurs. 
+L'application mobile doit être distribué sur les plateformes iOS et Android.
 
 ## Public Cible 
 Le public cible sont les membres de mon club d'haltérophilie, les athlètes et le coach de ce club.
