@@ -317,7 +317,7 @@ Disponibles sur le notion du projet : url
 # 5. Développement
 
 ## Intégration des Technologies 
-- Front-End : React, TypeScript, TanStack (Query + Router), ParkUI + PandaCSS
+- Front-End : React, TypeScript, TanStack (Query + Router), Shadcn + Tailwind
 - Back-End : Nest.js + MikroORM
 - Base de Données : PostgreSQL.
 - Recherche: Typesense
