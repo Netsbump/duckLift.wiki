@@ -26,8 +26,9 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 - [x] Définition d'un glossaire des domaines du système
 - [ ] Conception et modélisation de la base de donnée
 - [X] Schéma d'architecture de l'application
+- [ ] Bootstrap du projet (dépôts git, client, api, bdd) 
+- [ ] Dev CRUD feature d'exercice
 - [ ] Wireframes
-- [X] Creation des repos GitHub
 - [ ] Dev Client Web App (en cours)
 - [ ] Dev Back Api et BDD 
 - [ ] Schéma du deploiement de l'application
